@@ -17,6 +17,7 @@
     "f518",
     "f752"
   ],
+  "iteracion": 1,
   "nombres": [
     "header.characteristics.DLL",
     "authenticode.latest_signing_time",

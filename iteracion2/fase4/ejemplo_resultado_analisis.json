@@ -1,0 +1,103 @@
+{
+  "ejemplo": "Prueba – malicioso 1 (Win64)",
+  "sha256": "7e2359a69e804fbafc133a2867297fee8490b12a8b7de39af69877ff7bdda433",
+  "label_real": 1,
+  "resultado": {
+    "probabilidad_malware": 0.9978,
+    "veredicto": "MALICIOSO",
+    "nivel_riesgo": "ALTO",
+    "recomendacion": "No abra ni ejecute este archivo. Elimínelo y, si lo recibió por correo o mensajería, reporte al remitente como sospechoso.",
+    "factores": [
+      {
+        "caracteristica": "f706",
+        "nombre": "header.optional.minor_linker_version",
+        "grupo": "header",
+        "valor": 42.0,
+        "aporte_shap": 0.9178,
+        "efecto": "aumenta la sospecha",
+        "nombre_amigable": "Versión de la herramienta que lo armó",
+        "observacion": "El encabezado indica la versión menor 42 del enlazador (la herramienta que arma el programa).",
+        "efecto_corto": "hace desconfiar",
+        "peso": "mucho",
+        "termino": "encabezado",
+        "explicacion": "El encabezado indica la versión menor 42 del enlazador (la herramienta que arma el programa). Para el sistema, esto aumentó la sospecha mucho."
+      },
+      {
+        "caracteristica": "f1",
+        "nombre": "general.entropy",
+        "grupo": "general",
+        "valor": 7.636770248413086,
+        "aporte_shap": 0.6189,
+        "efecto": "aumenta la sospecha",
+        "nombre_amigable": "Desorden del archivo completo",
+        "observacion": "El archivo completo tiene entropía 7.6 de 8: muy desordenado: parece comprimido o cifrado.",
+        "efecto_corto": "hace desconfiar",
+        "peso": "mucho",
+        "termino": "entropía",
+        "explicacion": "El archivo completo tiene entropía 7.6 de 8: muy desordenado: parece comprimido o cifrado. Para el sistema, esto aumentó la sospecha mucho."
+      },
+      {
+        "caracteristica": "f775",
+        "nombre": "section.max_entropy",
+        "grupo": "section",
+        "valor": 7.779603958129883,
+        "aporte_shap": 0.6026,
+        "efecto": "aumenta la sospecha",
+        "nombre_amigable": "Parte más desordenada del archivo",
+        "observacion": "Su parte más desordenada tiene entropía 7.8 de 8: muy desordenado: parece comprimido o cifrado.",
+        "efecto_corto": "hace desconfiar",
+        "peso": "un poco",
+        "termino": "entropía",
+        "explicacion": "Su parte más desordenada tiene entropía 7.8 de 8: muy desordenado: parece comprimido o cifrado. Para el sistema, esto aumentó la sospecha un poco."
+      },
+      {
+        "caracteristica": "f739",
+        "nombre": "header.characteristics.DLL",
+        "grupo": "header",
+        "valor": 0.0,
+        "aporte_shap": 0.5476,
+        "efecto": "aumenta la sospecha",
+        "nombre_amigable": "Tipo de archivo (programa o biblioteca)",
+        "observacion": "Es un programa ejecutable (.exe), no una biblioteca (DLL).",
+        "efecto_corto": "hace desconfiar",
+        "peso": "un poco",
+        "termino": "biblioteca (DLL)",
+        "explicacion": "Es un programa ejecutable (.exe), no una biblioteca (DLL). Para el sistema, esto aumentó la sospecha un poco."
+      },
+      {
+        "caracteristica": "f2413",
+        "nombre": "datadirectories.SECURITY.size",
+        "grupo": "datadirectories",
+        "valor": 0.0,
+        "aporte_shap": 0.4899,
+        "efecto": "aumenta la sospecha",
+        "nombre_amigable": "Espacio reservado para la firma digital",
+        "observacion": "No reserva espacio para una firma digital.",
+        "efecto_corto": "hace desconfiar",
+        "peso": "un poco",
+        "termino": "firma digital",
+        "explicacion": "No reserva espacio para una firma digital. Para el sistema, esto aumentó la sospecha un poco."
+      }
+    ],
+    "glosario": [
+      {
+        "termino": "encabezado",
+        "definicion": "La 'ficha técnica' que todo programa de Windows lleva al inicio del archivo: dice qué tipo de archivo es, cómo está organizado y qué protecciones usa."
+      },
+      {
+        "termino": "entropía",
+        "definicion": "Medida de qué tan 'desordenados' están los datos. Es alta cuando el contenido está comprimido o cifrado, algo que el malware usa para esconder su código, aunque algunos programas legítimos también lo hacen."
+      },
+      {
+        "termino": "biblioteca (DLL)",
+        "definicion": "Archivo con funciones que otros programas usan; no se abre solo. Un programa (.exe) sí se ejecuta directamente."
+      },
+      {
+        "termino": "firma digital",
+        "definicion": "Sello electrónico que el fabricante pone a su programa y que Windows puede comprobar. Mucho software legítimo lo trae; un programa sin firma no es necesariamente peligroso, pero da menos garantías."
+      }
+    ],
+    "modelo": "XGBoost",
+    "latencia_ms": 22.9
+  }
+}

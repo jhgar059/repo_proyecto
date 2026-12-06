@@ -1,0 +1,17 @@
+{
+  "mejores_hiperparametros": {
+    "n_estimators": 350,
+    "min_samples_leaf": 2,
+    "max_features": "sqrt",
+    "max_depth": 30
+  },
+  "f1_cv": 0.9538,
+  "tiempo_entrenamiento_s": 15501.3,
+  "tiempo_busqueda_s": 14171.5,
+  "tiempo_modelo_final_s": 1329.8,
+  "n_muestra_busqueda": 137249,
+  "archivo_modelo": "random_forest.joblib",
+  "tamano_modelo_mb": 256.9,
+  "n_arboles": 350,
+  "n_nodos_total": 11806756
+}

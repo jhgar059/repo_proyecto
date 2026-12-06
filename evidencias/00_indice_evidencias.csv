@@ -1,7 +1,7 @@
 carpeta,archivo,estado,tamano_mb,descripcion,origen
 00_resumen,cuadro_cumplimiento_metas.csv,presente,0.0,Cuadro de cumplimiento de las metas del anteproyecto.,/content/drive/MyDrive/trabajo_grado_malware/ember2024/cuadro_cumplimiento_metas.csv
 00_resumen,entorno_versiones.json,presente,0.001,Versiones de Python y de las bibliotecas de la corrida (incluye el commit de thrember).,/content/drive/MyDrive/trabajo_grado_malware/ember2024/entorno_versiones.json
-00_resumen,registro_memoria.csv,presente,0.022,Registro del uso de RAM del proceso en cada punto de control (evidencia de que la corrida cabe en Colab).,/content/drive/MyDrive/trabajo_grado_malware/ember2024/registro_memoria.csv
+00_resumen,registro_memoria.csv,presente,0.023,Registro del uso de RAM del proceso en cada punto de control (evidencia de que la corrida cabe en Colab).,/content/drive/MyDrive/trabajo_grado_malware/ember2024/registro_memoria.csv
 00_resumen,resultados_para_documento.json,presente,0.03,Consolidado de los resúmenes de todas las fases + configuración usada.,/content/drive/MyDrive/trabajo_grado_malware/ember2024/resultados_para_documento.json
 01_dataset,diccionario_caracteristicas.csv,presente,0.107,Diccionario completo: nombre legible y grupo de cada una de las 2.568 posiciones del vector.,/content/drive/MyDrive/trabajo_grado_malware/ember2024/datos/diccionario_caracteristicas.csv
 01_dataset,diccionario_grupos.csv,presente,0.001,"Diccionario de datos por grupo: los 12 grupos del vector EMBER2024, n.º de variables y descripción.",/content/drive/MyDrive/trabajo_grado_malware/ember2024/datos/diccionario_grupos.csv
@@ -95,4 +95,4 @@ carpeta,archivo,estado,tamano_mb,descripcion,origen
 06_figuras,fig_shap_local_malicioso.png,presente,0.208,Explicación local SHAP (waterfall) de un archivo malicioso.,/content/drive/MyDrive/trabajo_grado_malware/ember2024/figuras/fig_shap_local_malicioso.png
 06_figuras,fig_shap_por_grupo.png,presente,0.078,Aporte de cada grupo de características a las decisiones (SHAP).,/content/drive/MyDrive/trabajo_grado_malware/ember2024/figuras/fig_shap_por_grupo.png
 06_figuras,fig_sus_resultados.png,presente,0.141,Puntajes SUS por participante y promedio por ítem (con respuestas reales).,/content/drive/MyDrive/trabajo_grado_malware/ember2024/figuras/fig_sus_resultados.png
-06_figuras,fig_tiempos_modelos.png,presente,0.049,Tiempo de entrenamiento y latencia de predicción por modelo.,/content/drive/MyDrive/trabajo_grado_malware/ember2024/figuras/fig_tiempos_modelos.png
+06_figuras,fig_tiempos_modelos.png,presente,0.05,Tiempo de entrenamiento y latencia de predicción por modelo.,/content/drive/MyDrive/trabajo_grado_malware/ember2024/figuras/fig_tiempos_modelos.png

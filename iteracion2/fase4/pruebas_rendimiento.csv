@@ -1,0 +1,5 @@
+tamano,extraccion_ms_p50,prediccion_ms_p50,total_ms_p50,total_ms_p95,total_ms_max,cumple_meta
+0.1 MB,141.3,52.1,197.8,232.3,295.5,True
+1 MB,790.3,22.3,813.6,1468.5,1532.2,True
+5 MB,3973.1,22.2,4010.3,6214.6,6251.7,True
+20 MB,18204.6,22.5,18227.3,21015.8,24868.0,False

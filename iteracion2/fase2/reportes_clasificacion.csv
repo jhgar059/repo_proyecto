@@ -1,0 +1,16 @@
+modelo,clase,precision,recall,f1-score,support
+Random Forest,benigno,0.955794,0.970779,0.963228,269940.0
+Random Forest,malicioso,0.97032,0.955111,0.962655,270000.0
+Random Forest,accuracy,,,0.962944,539940.0
+Random Forest,macro avg,0.963057,0.962945,0.962942,539940.0
+Random Forest,weighted avg,0.963058,0.962944,0.962942,539940.0
+XGBoost,benigno,0.959684,0.975217,0.967388,269940.0
+XGBoost,malicioso,0.974815,0.959041,0.966863,270000.0
+XGBoost,accuracy,,,0.967128,539940.0
+XGBoost,macro avg,0.967249,0.967129,0.967126,539940.0
+XGBoost,weighted avg,0.96725,0.967128,0.967126,539940.0
+Red Neuronal Densa,benigno,0.941871,0.962447,0.952048,269940.0
+Red Neuronal Densa,malicioso,0.961617,0.940615,0.951,270000.0
+Red Neuronal Densa,accuracy,,,0.95153,539940.0
+Red Neuronal Densa,macro avg,0.951744,0.951531,0.951524,539940.0
+Red Neuronal Densa,weighted avg,0.951745,0.95153,0.951524,539940.0

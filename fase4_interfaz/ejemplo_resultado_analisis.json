@@ -98,6 +98,6 @@
       }
     ],
     "modelo": "Random Forest",
-    "latencia_ms": 28.4
+    "latencia_ms": 29.3
   }
 }

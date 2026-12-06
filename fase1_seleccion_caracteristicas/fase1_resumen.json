@@ -1,4 +1,6 @@
 {
+  "iteracion": 1,
+  "regla_pct_f1_conservado": 95.0,
   "n_train_muestreado_fase1a": 585371,
   "n_muestra_seleccion": 147634,
   "n_muestra_entrenamiento": 110725,
@@ -154,5 +156,5 @@
     }
   },
   "tiempo_ranking_s": 963.9,
-  "tiempo_fase_s": 64.6
+  "tiempo_fase_s": 107.7
 }

@@ -1,0 +1,14 @@
+--- Ejemplo malicioso (sha256 53a5bda479041e22267e6177996826536ebf8a861d4889d37d2457331468ed57, Win64, índice de prueba 404471): probabilidad de malware = 1.000, riesgo ALTO ---
+  • Una de sus partes está marcada para poder modificarse y ejecutarse al mismo tiempo, algo poco habitual en programas normales y típico de código empaquetado. Para el sistema, esto aumentó la sospecha mucho.
+  • Los datos añadidos al final ocupan el 72,1 % del archivo. Para el sistema, esto aumentó la sospecha un poco.
+  • Es un programa ejecutable (.exe), no una biblioteca (DLL). Para el sistema, esto aumentó la sospecha ligeramente.
+  • No incluye tabla de reubicaciones. Para el sistema, esto aumentó la sospecha ligeramente.
+  • Tiene datos añadidos al final del archivo, poco desordenados (entropía 3.3 de 8). Para el sistema, esto aumentó la sospecha ligeramente.
+
+--- Ejemplo benigno (sha256 38652415cff3bd6a5a3d516d6fde6183f4f893aedc319de0738f920a5086a446, Win32, índice de prueba 157877): probabilidad de malware = 0.000, riesgo MUY BAJO ---
+  • Reserva unos 12 KB para la firma digital. Para el sistema, esto redujo la sospecha mucho.
+  • El 6,5 % de su contenido tiene un nivel de desorden muy alto (franja 13 de 15). Para el sistema, esto redujo la sospecha mucho.
+  • Es una biblioteca (DLL): un archivo que otros programas usan y que no se abre solo. Para el sistema, esto redujo la sospecha mucho.
+  • Tiene firma digital con sello de fecha del 20/10/2024. Para el sistema, esto redujo la sospecha mucho.
+  • Incluye información de depuración, la que suelen dejar los compiladores al generar el programa. Para el sistema, esto redujo la sospecha mucho.
+

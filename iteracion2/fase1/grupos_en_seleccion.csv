@@ -1,0 +1,12 @@
+grupo,nombre_grupo,n_seleccionadas,n_en_el_vector
+header,Encabezados PE,11,74
+section,Secciones,9,224
+byteentropy,Histograma byte-entropía,7,256
+authenticode,Firma Authenticode,6,8
+pefilewarnings,Advertencias de formato,4,88
+imports,Importaciones,3,1282
+datadirectories,Directorios de datos,3,34
+histogram,Histograma de bytes,3,256
+strings,Cadenas de texto,2,177
+exports,Exportaciones,1,129
+general,Información general,1,7

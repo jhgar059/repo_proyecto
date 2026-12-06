@@ -349,3 +349,92 @@ fecha_hora,punto,ram_proceso_gb,ram_disponible_gb,ram_total_gb
 2026-11-03 17:41:31,fase4a analizador listo,2.703,8.577,12.671
 2026-11-03 17:41:40,fase4b pruebas fin,2.722,8.613,12.671
 2026-11-03 17:42:39,exportación fin,2.601,8.688,12.671
+2026-11-14 03:53:54,inicio,0.425,10.721,12.671
+2026-11-14 03:53:56,fase1a tras Win32_train.zip,0.419,11.324,12.671
+2026-11-14 03:53:56,fase1a tras Win32_test.zip,0.419,11.381,12.671
+2026-11-14 03:53:56,fase1a tras Win64_train.zip,0.419,11.373,12.671
+2026-11-14 03:53:57,fase1a tras Win64_test.zip,0.419,11.357,12.671
+2026-11-14 03:53:57,fase1a tras Dot_Net_train.zip,0.419,11.321,12.671
+2026-11-14 03:53:58,fase1a tras Dot_Net_test.zip,0.419,11.298,12.671
+2026-11-14 03:53:58,fase1a tras challenge.zip,0.419,11.283,12.671
+2026-11-14 03:55:47,fase1a fin,0.736,10.240,12.671
+2026-11-14 03:55:47,fase1b inicio,0.736,10.240,12.671
+2026-11-14 03:56:29,fase1b muestra cargada,1.917,9.128,12.671
+2026-11-14 03:56:37,fase1b tras partición (matriz original liberada),1.891,9.132,12.671
+2026-11-14 03:56:42,fase1b tras datasets reducidos,1.939,7.395,12.671
+2026-11-14 03:56:46,fase1b fin,0.505,9.726,12.671
+2026-11-14 03:56:47,fase2 inicio,0.509,10.575,12.671
+2026-11-14 03:56:56,fase2 matrices listas (DataFrames liberados),0.850,10.232,12.671
+2026-11-14 03:57:08,fase2 tras Random Forest,1.762,9.339,12.671
+2026-11-14 03:57:09,fase2 tras XGBoost,1.766,9.339,12.671
+2026-11-14 03:57:21,fase2 tras red neuronal,2.276,9.204,12.671
+2026-11-14 03:58:55,fase2 fin (modelos liberados),1.176,9.897,12.671
+2026-11-14 03:58:59,fase3 modelo cargado,2.131,8.980,12.671
+2026-11-14 03:59:45,fase3 fin (modelo y explicadores liberados),1.230,9.915,12.671
+2026-11-14 03:59:53,fase4a analizador listo,2.705,8.479,12.671
+2026-11-14 03:59:59,fase4b pruebas fin,2.723,8.440,12.671
+2026-11-14 04:00:53,exportación fin,2.603,8.585,12.671
+2026-11-23 21:26:44,inicio,0.425,10.807,12.671
+2026-11-23 21:28:09,fase4a analizador listo,1.894,9.301,12.671
+2026-11-23 21:28:31,fase4b pruebas fin,1.913,9.231,12.671
+2026-12-05 21:19:09,inicio,0.422,10.739,12.671
+2026-12-05 21:19:11,fase1a tras Win32_train.zip,0.416,11.393,12.671
+2026-12-05 21:19:11,fase1a tras Win32_test.zip,0.416,11.362,12.671
+2026-12-05 21:19:11,fase1a tras Win64_train.zip,0.416,11.358,12.671
+2026-12-05 21:19:11,fase1a tras Win64_test.zip,0.416,11.355,12.671
+2026-12-05 21:19:12,fase1a tras Dot_Net_train.zip,0.416,11.343,12.671
+2026-12-05 21:19:12,fase1a tras Dot_Net_test.zip,0.416,11.312,12.671
+2026-12-05 21:19:13,fase1a tras challenge.zip,0.416,11.302,12.671
+2026-12-05 21:21:26,fase1a fin,0.887,10.228,12.671
+2026-12-05 21:21:27,fase1b inicio,0.887,10.233,12.671
+2026-12-05 21:22:11,fase1b muestra cargada,1.916,9.211,12.671
+2026-12-05 21:22:18,fase1b tras partición (matriz original liberada),1.888,9.249,12.671
+2026-12-05 21:23:51,fase1b tras datasets reducidos,1.920,9.239,12.671
+2026-12-05 21:23:53,fase1b fin,0.538,10.608,12.671
+2026-12-05 21:23:53,fase2 inicio,0.543,10.605,12.671
+2026-12-05 21:23:56,fase2 matrices listas (DataFrames liberados),1.129,10.002,12.671
+2026-12-06 01:42:40,fase2 tras Random Forest,2.471,8.398,12.671
+2026-12-06 01:56:54,fase2 tras XGBoost,2.423,8.445,12.671
+2026-12-06 02:05:19,fase2 tras red neuronal,2.882,8.362,12.671
+2026-12-06 02:07:15,fase2 fin (modelos liberados),1.371,9.767,12.671
+2026-12-06 02:25:55,inicio,1.442,9.733,12.671
+2026-12-06 02:25:56,fase1a tras Win32_train.zip,1.343,10.689,12.671
+2026-12-06 02:25:57,fase1a tras Win32_test.zip,1.343,10.647,12.671
+2026-12-06 02:25:58,fase1a tras Win64_train.zip,1.343,10.614,12.671
+2026-12-06 02:25:59,fase1a tras Win64_test.zip,1.343,10.579,12.671
+2026-12-06 02:26:00,fase1a tras Dot_Net_train.zip,1.343,10.551,12.671
+2026-12-06 02:26:02,fase1a tras Dot_Net_test.zip,1.343,10.531,12.671
+2026-12-06 02:26:03,fase1a tras challenge.zip,1.343,10.522,12.671
+2026-12-06 02:26:27,fase1a fin,1.876,9.721,12.671
+2026-12-06 02:26:27,fase1b inicio,1.876,9.762,12.671
+2026-12-06 02:27:58,fase1b muestra cargada,2.592,8.345,12.671
+2026-12-06 02:28:08,fase1b tras partición (matriz original liberada),2.569,8.344,12.671
+2026-12-06 02:28:12,fase1b tras datasets reducidos,2.643,8.328,12.671
+2026-12-06 02:28:15,fase1b fin,1.181,9.779,12.671
+2026-12-06 02:28:16,fase2 inicio,1.187,9.779,12.671
+2026-12-06 02:28:28,fase2 matrices listas (DataFrames liberados),1.564,9.429,12.671
+2026-12-06 02:31:29,inicio,0.422,10.718,12.671
+2026-12-06 02:31:32,fase1a tras Win32_train.zip,0.415,11.384,12.671
+2026-12-06 02:31:32,fase1a tras Win32_test.zip,0.415,11.380,12.671
+2026-12-06 02:31:32,fase1a tras Win64_train.zip,0.415,11.372,12.671
+2026-12-06 02:31:33,fase1a tras Win64_test.zip,0.415,11.372,12.671
+2026-12-06 02:31:33,fase1a tras Dot_Net_train.zip,0.415,11.372,12.671
+2026-12-06 02:31:33,fase1a tras Dot_Net_test.zip,0.415,11.340,12.671
+2026-12-06 02:31:34,fase1a tras challenge.zip,0.415,11.309,12.671
+2026-12-06 02:33:53,fase1a fin,0.689,10.430,12.671
+2026-12-06 02:33:53,fase1b inicio,0.689,10.431,12.671
+2026-12-06 02:34:38,fase1b muestra cargada,1.920,9.190,12.671
+2026-12-06 02:34:45,fase1b tras partición (matriz original liberada),1.894,9.234,12.671
+2026-12-06 02:34:55,fase1b tras datasets reducidos,2.044,9.122,12.671
+2026-12-06 02:35:00,fase1b fin,0.543,10.598,12.671
+2026-12-06 02:35:00,fase2 inicio,0.548,10.598,12.671
+2026-12-06 02:35:12,fase2 matrices listas (DataFrames liberados),1.117,10.019,12.671
+2026-12-06 02:35:23,fase2 tras Random Forest,2.839,8.274,12.671
+2026-12-06 02:35:25,fase2 tras XGBoost,2.869,8.253,12.671
+2026-12-06 02:35:36,fase2 tras red neuronal,3.382,8.122,12.671
+2026-12-06 02:38:02,fase2 fin (modelos liberados),1.227,9.919,12.671
+2026-12-06 02:38:02,fase3 modelo cargado,1.273,9.875,12.671
+2026-12-06 02:39:43,fase3 fin (modelo y explicadores liberados),1.305,9.847,12.671
+2026-12-06 02:39:45,fase4a analizador listo,1.678,9.499,12.671
+2026-12-06 02:48:03,fase4b pruebas fin,1.943,9.287,12.671
+2026-12-06 02:48:39,exportación fin,1.776,9.420,12.671

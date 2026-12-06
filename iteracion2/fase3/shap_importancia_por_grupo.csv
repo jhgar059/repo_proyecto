@@ -1,0 +1,12 @@
+grupo,nombre_grupo,n_caracteristicas_en_seleccion,suma_shap_medio_abs,pct_del_total
+header,Encabezados PE,11,2.0954983,20.97
+section,Secciones,9,1.6380564,16.39
+pefilewarnings,Advertencias de formato,4,1.2219418,12.23
+datadirectories,Directorios de datos,3,1.2136313,12.15
+authenticode,Firma Authenticode,6,1.1429478,11.44
+byteentropy,Histograma byte-entropía,7,0.94174474,9.42
+histogram,Histograma de bytes,3,0.5728086,5.73
+strings,Cadenas de texto,2,0.3787059,3.79
+exports,Exportaciones,1,0.2953572,2.96
+imports,Importaciones,3,0.2911229,2.91
+general,Información general,1,0.20053592,2.01

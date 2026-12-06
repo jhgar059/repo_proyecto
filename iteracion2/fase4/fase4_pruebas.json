@@ -1,0 +1,105 @@
+{
+  "pruebas_funcionales": [
+    {
+      "codigo": "PF-01",
+      "descripcion": "PE válido: veredicto, probabilidad y factores",
+      "resultado": "PASA",
+      "detalle": "veredicto=MALICIOSO p=0.9357 factores=5"
+    },
+    {
+      "codigo": "PF-02",
+      "descripcion": "PE con indicadores sospechosos se analiza sin error",
+      "resultado": "PASA",
+      "detalle": "p=0.6675 riesgo=MEDIO"
+    },
+    {
+      "codigo": "PF-03",
+      "descripcion": "Archivo no PE: se rechaza por extensión y por contenido",
+      "resultado": "PASA",
+      "detalle": "No se admite el tipo de archivo '.txt'. El sistema solo anal | El contenido del archivo no corresponde a un ejecutable de W"
+    },
+    {
+      "codigo": "PF-04",
+      "descripcion": "Archivo vacío: error controlado",
+      "resultado": "PASA",
+      "detalle": "El archivo está vacío. Seleccione un archivo válido."
+    },
+    {
+      "codigo": "PF-05",
+      "descripcion": "Archivo mayor al límite: rechazo controlado",
+      "resultado": "PASA",
+      "detalle": "El archivo supera el límite de 5 MB permitido para el análisis."
+    },
+    {
+      "codigo": "PF-06",
+      "descripcion": "Determinismo: mismo archivo, mismo resultado",
+      "resultado": "PASA",
+      "detalle": ""
+    },
+    {
+      "codigo": "PF-07",
+      "descripcion": "Latencia extremo a extremo < 10 s (archivo de 5 MB, el límite de la interfaz)",
+      "resultado": "PASA",
+      "detalle": "4005.9 ms"
+    },
+    {
+      "codigo": "PF-08",
+      "descripcion": "Coherencia con ejemplos etiquetados de EMBER2024 (exploratoria, sin umbral)",
+      "resultado": "INFORMATIVA",
+      "detalle": "4/6 coinciden con la etiqueta real"
+    },
+    {
+      "codigo": "PF-09",
+      "descripcion": "La interfaz Gradio se construye sin errores",
+      "resultado": "PASA",
+      "detalle": "Blocks"
+    }
+  ],
+  "n_pasan": 8,
+  "n_total": 8,
+  "n_exploratorias": 1,
+  "limite_interfaz_mb": 5.0,
+  "rendimiento": [
+    {
+      "tamano": "0.1 MB",
+      "extraccion_ms_p50": 141.3,
+      "prediccion_ms_p50": 52.1,
+      "total_ms_p50": 197.8,
+      "total_ms_p95": 232.3,
+      "total_ms_max": 295.5,
+      "cumple_meta": true
+    },
+    {
+      "tamano": "1 MB",
+      "extraccion_ms_p50": 790.3,
+      "prediccion_ms_p50": 22.3,
+      "total_ms_p50": 813.6,
+      "total_ms_p95": 1468.5,
+      "total_ms_max": 1532.2,
+      "cumple_meta": true
+    },
+    {
+      "tamano": "5 MB",
+      "extraccion_ms_p50": 3973.1,
+      "prediccion_ms_p50": 22.2,
+      "total_ms_p50": 4010.3,
+      "total_ms_p95": 6214.6,
+      "total_ms_max": 6251.7,
+      "cumple_meta": true
+    },
+    {
+      "tamano": "20 MB",
+      "extraccion_ms_p50": 18204.6,
+      "prediccion_ms_p50": 22.5,
+      "total_ms_p50": 18227.3,
+      "total_ms_p95": 21015.8,
+      "total_ms_max": 24868.0,
+      "cumple_meta": false
+    }
+  ],
+  "repeticiones": 20,
+  "meta_latencia_s": 10.0,
+  "entorno": "Google Colab (CPU)",
+  "modelo_evaluado": "XGBoost",
+  "n_caracteristicas": 50
+}

@@ -1,0 +1,275 @@
+{
+  "modelo_explicado": "XGBoost",
+  "tecnica_principal": "SHAP (TreeExplainer)",
+  "tecnica_contraste": "LIME (LimeTabularExplainer)",
+  "escala_shap": "log-odds",
+  "n_archivos_explicados": 2000,
+  "shap_aproximado": false,
+  "cobertura_explicacion_pct": 100.0,
+  "error_fidelidad_shap": 0.0,
+  "ms_por_explicacion_shap": 10.93,
+  "ms_por_explicacion_lime_mediana": 612.5,
+  "acuerdo_shap_lime_jaccard_top5": 0.0767,
+  "n_instancias_acuerdo": 100,
+  "top_10_global": [
+    {
+      "columna": "f739",
+      "nombre": "header.characteristics.DLL",
+      "grupo": "header",
+      "shap_medio_abs": 1.0450199842453003
+    },
+    {
+      "columna": "f2547",
+      "nombre": "pefilewarnings.w67_Suspicious flags set for section",
+      "grupo": "pefilewarnings",
+      "shap_medio_abs": 0.7204800248146057
+    },
+    {
+      "columna": "f2413",
+      "nombre": "datadirectories.SECURITY.size",
+      "grupo": "datadirectories",
+      "shap_medio_abs": 0.5929499864578247
+    },
+    {
+      "columna": "f2478",
+      "nombre": "authenticode.latest_signing_time",
+      "grupo": "authenticode",
+      "shap_medio_abs": 0.48618999123573303
+    },
+    {
+      "columna": "f2417",
+      "nombre": "datadirectories.DEBUG.size",
+      "grupo": "datadirectories",
+      "shap_medio_abs": 0.4233900010585785
+    },
+    {
+      "columna": "f2477",
+      "nombre": "authenticode.chain_max_depth",
+      "grupo": "authenticode",
+      "shap_medio_abs": 0.36021000146865845
+    },
+    {
+      "columna": "f993",
+      "nombre": "section.overlay.entropy",
+      "grupo": "section",
+      "shap_medio_abs": 0.3465000092983246
+    },
+    {
+      "columna": "f706",
+      "nombre": "header.optional.minor_linker_version",
+      "grupo": "header",
+      "shap_medio_abs": 0.30195000767707825
+    },
+    {
+      "columna": "f2276",
+      "nombre": "exports.has_exports",
+      "grupo": "exports",
+      "shap_medio_abs": 0.2953599989414215
+    },
+    {
+      "columna": "f992",
+      "nombre": "section.overlay.size_ratio",
+      "grupo": "section",
+      "shap_medio_abs": 0.29082998633384705
+    }
+  ],
+  "aporte_por_grupo": {
+    "header": 2.0954999923706055,
+    "section": 1.6380599737167358,
+    "pefilewarnings": 1.221940040588379,
+    "datadirectories": 1.213629961013794,
+    "authenticode": 1.1429500579833984,
+    "byteentropy": 0.9417399764060974,
+    "histogram": 0.5728099942207336,
+    "strings": 0.378710001707077,
+    "exports": 0.2953599989414215,
+    "imports": 0.2911199927330017,
+    "general": 0.20054000616073608
+  },
+  "valor_base": -0.002148884581401944,
+  "ejemplo_malicioso": {
+    "indice_prueba": 404471,
+    "probabilidad": 0.9995123147964478,
+    "explicacion": [
+      "Una de sus partes está marcada para poder modificarse y ejecutarse al mismo tiempo, algo poco habitual en programas normales y típico de código empaquetado. Para el sistema, esto aumentó la sospecha mucho.",
+      "Los datos añadidos al final ocupan el 72,1 % del archivo. Para el sistema, esto aumentó la sospecha un poco.",
+      "Es un programa ejecutable (.exe), no una biblioteca (DLL). Para el sistema, esto aumentó la sospecha ligeramente.",
+      "No incluye tabla de reubicaciones. Para el sistema, esto aumentó la sospecha ligeramente.",
+      "Tiene datos añadidos al final del archivo, poco desordenados (entropía 3.3 de 8). Para el sistema, esto aumentó la sospecha ligeramente."
+    ],
+    "factores": [
+      {
+        "caracteristica": "f2547",
+        "nombre": "pefilewarnings.w67_Suspicious flags set for section",
+        "grupo": "pefilewarnings",
+        "valor": 1.0,
+        "aporte_shap": 2.308,
+        "efecto": "aumenta la sospecha",
+        "nombre_amigable": "Una parte se puede modificar y ejecutar a la vez",
+        "observacion": "Una de sus partes está marcada para poder modificarse y ejecutarse al mismo tiempo, algo poco habitual en programas normales y típico de código empaquetado.",
+        "efecto_corto": "hace desconfiar",
+        "peso": "mucho",
+        "termino": "sección",
+        "explicacion": "Una de sus partes está marcada para poder modificarse y ejecutarse al mismo tiempo, algo poco habitual en programas normales y típico de código empaquetado. Para el sistema, esto aumentó la sospecha mucho."
+      },
+      {
+        "caracteristica": "f992",
+        "nombre": "section.overlay.size_ratio",
+        "grupo": "section",
+        "valor": 0.7209051847457886,
+        "aporte_shap": 0.9088,
+        "efecto": "aumenta la sospecha",
+        "nombre_amigable": "Tamaño de los datos añadidos al final",
+        "observacion": "Los datos añadidos al final ocupan el 72,1 % del archivo.",
+        "efecto_corto": "hace desconfiar",
+        "peso": "un poco",
+        "termino": "datos añadidos (overlay)",
+        "explicacion": "Los datos añadidos al final ocupan el 72,1 % del archivo. Para el sistema, esto aumentó la sospecha un poco."
+      },
+      {
+        "caracteristica": "f739",
+        "nombre": "header.characteristics.DLL",
+        "grupo": "header",
+        "valor": 0.0,
+        "aporte_shap": 0.6944,
+        "efecto": "aumenta la sospecha",
+        "nombre_amigable": "Tipo de archivo (programa o biblioteca)",
+        "observacion": "Es un programa ejecutable (.exe), no una biblioteca (DLL).",
+        "efecto_corto": "hace desconfiar",
+        "peso": "ligeramente",
+        "termino": "biblioteca (DLL)",
+        "explicacion": "Es un programa ejecutable (.exe), no una biblioteca (DLL). Para el sistema, esto aumentó la sospecha ligeramente."
+      },
+      {
+        "caracteristica": "f2437",
+        "nombre": "datadirectories.has_relocs",
+        "grupo": "datadirectories",
+        "valor": 0.0,
+        "aporte_shap": 0.6107,
+        "efecto": "aumenta la sospecha",
+        "nombre_amigable": "Tabla de reubicaciones",
+        "observacion": "No incluye tabla de reubicaciones.",
+        "efecto_corto": "hace desconfiar",
+        "peso": "ligeramente",
+        "termino": "reubicaciones",
+        "explicacion": "No incluye tabla de reubicaciones. Para el sistema, esto aumentó la sospecha ligeramente."
+      },
+      {
+        "caracteristica": "f993",
+        "nombre": "section.overlay.entropy",
+        "grupo": "section",
+        "valor": 3.339193820953369,
+        "aporte_shap": 0.5855,
+        "efecto": "aumenta la sospecha",
+        "nombre_amigable": "Datos añadidos al final del archivo",
+        "observacion": "Tiene datos añadidos al final del archivo, poco desordenados (entropía 3.3 de 8).",
+        "efecto_corto": "hace desconfiar",
+        "peso": "ligeramente",
+        "termino": "datos añadidos (overlay)",
+        "explicacion": "Tiene datos añadidos al final del archivo, poco desordenados (entropía 3.3 de 8). Para el sistema, esto aumentó la sospecha ligeramente."
+      }
+    ]
+  },
+  "ejemplo_benigno": {
+    "indice_prueba": 157877,
+    "probabilidad": 0.00039400788955390453,
+    "explicacion": [
+      "Reserva unos 12 KB para la firma digital. Para el sistema, esto redujo la sospecha mucho.",
+      "El 6,5 % de su contenido tiene un nivel de desorden muy alto (franja 13 de 15). Para el sistema, esto redujo la sospecha mucho.",
+      "Es una biblioteca (DLL): un archivo que otros programas usan y que no se abre solo. Para el sistema, esto redujo la sospecha mucho.",
+      "Tiene firma digital con sello de fecha del 20/10/2024. Para el sistema, esto redujo la sospecha mucho.",
+      "Incluye información de depuración, la que suelen dejar los compiladores al generar el programa. Para el sistema, esto redujo la sospecha mucho."
+    ],
+    "factores": [
+      {
+        "caracteristica": "f2413",
+        "nombre": "datadirectories.SECURITY.size",
+        "grupo": "datadirectories",
+        "valor": 12128.0,
+        "aporte_shap": -1.2404,
+        "efecto": "reduce la sospecha",
+        "nombre_amigable": "Espacio reservado para la firma digital",
+        "observacion": "Reserva unos 12 KB para la firma digital.",
+        "efecto_corto": "hace confiar",
+        "peso": "mucho",
+        "termino": "firma digital",
+        "explicacion": "Reserva unos 12 KB para la firma digital. Para el sistema, esto redujo la sospecha mucho."
+      },
+      {
+        "caracteristica": "f483",
+        "nombre": "byteentropy.entropia13_byte12",
+        "grupo": "byteentropy",
+        "valor": 0.06498939543962479,
+        "aporte_shap": -1.0316,
+        "efecto": "reduce la sospecha",
+        "nombre_amigable": "Contenido con desorden muy alto (franja 13 de 15)",
+        "observacion": "El 6,5 % de su contenido tiene un nivel de desorden muy alto (franja 13 de 15).",
+        "efecto_corto": "hace confiar",
+        "peso": "mucho",
+        "termino": "entropía",
+        "explicacion": "El 6,5 % de su contenido tiene un nivel de desorden muy alto (franja 13 de 15). Para el sistema, esto redujo la sospecha mucho."
+      },
+      {
+        "caracteristica": "f739",
+        "nombre": "header.characteristics.DLL",
+        "grupo": "header",
+        "valor": 1.0,
+        "aporte_shap": -1.0191,
+        "efecto": "reduce la sospecha",
+        "nombre_amigable": "Tipo de archivo (programa o biblioteca)",
+        "observacion": "Es una biblioteca (DLL): un archivo que otros programas usan y que no se abre solo.",
+        "efecto_corto": "hace confiar",
+        "peso": "mucho",
+        "termino": "biblioteca (DLL)",
+        "explicacion": "Es una biblioteca (DLL): un archivo que otros programas usan y que no se abre solo. Para el sistema, esto redujo la sospecha mucho."
+      },
+      {
+        "caracteristica": "f2478",
+        "nombre": "authenticode.latest_signing_time",
+        "grupo": "authenticode",
+        "valor": 1729394944.0,
+        "aporte_shap": -1.0074,
+        "efecto": "reduce la sospecha",
+        "nombre_amigable": "Firma digital (fecha de la firma)",
+        "observacion": "Tiene firma digital con sello de fecha del 20/10/2024.",
+        "efecto_corto": "hace confiar",
+        "peso": "mucho",
+        "termino": "firma digital",
+        "explicacion": "Tiene firma digital con sello de fecha del 20/10/2024. Para el sistema, esto redujo la sospecha mucho."
+      },
+      {
+        "caracteristica": "f2417",
+        "nombre": "datadirectories.DEBUG.size",
+        "grupo": "datadirectories",
+        "valor": 84.0,
+        "aporte_shap": -0.9527,
+        "efecto": "reduce la sospecha",
+        "nombre_amigable": "Información de depuración",
+        "observacion": "Incluye información de depuración, la que suelen dejar los compiladores al generar el programa.",
+        "efecto_corto": "hace confiar",
+        "peso": "mucho",
+        "termino": "información de depuración",
+        "explicacion": "Incluye información de depuración, la que suelen dejar los compiladores al generar el programa. Para el sistema, esto redujo la sospecha mucho."
+      }
+    ]
+  },
+  "traduccion": {
+    "modulo": "fase3/traduccion_amigable.py",
+    "caracteristicas_con_ficha": 30,
+    "terminos_glosario": [
+      "biblioteca (DLL)",
+      "datos añadidos (overlay)",
+      "encabezado",
+      "entropía",
+      "exportaciones",
+      "firma digital",
+      "huella numérica (hashing)",
+      "información de depuración",
+      "programa empaquetado",
+      "protecciones del sistema (ASLR/DEP)",
+      "reubicaciones",
+      "sección"
+    ]
+  },
+  "acierto_en_muestra_explicada": 0.969
+}

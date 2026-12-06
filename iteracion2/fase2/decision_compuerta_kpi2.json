@@ -1,0 +1,21 @@
+{
+  "iteracion": 2,
+  "K": 50,
+  "modelo_seleccionado": "XGBoost",
+  "metas": {
+    "f1_minimo": 0.95,
+    "fpr_maximo": 0.05,
+    "latencia_maxima_s": 10.0,
+    "sus_minimo": 70.0,
+    "reduccion_dimensionalidad_minima_pct": 90.0
+  },
+  "cumplimiento": {
+    "f1": true,
+    "fpr": true,
+    "latencia": true
+  },
+  "pasa_compuerta_kpi2": true,
+  "regla": "fijada antes de correr: si el modelo seleccionado cumple F1, FPR y latencia, se adopta en la interfaz y se repiten las Fases 3 y 4; si no, la interfaz sigue con la iteración 1 y esta iteración se reporta",
+  "decision": "adoptar el modelo de esta iteración en la interfaz (repetir las Fases 3 y 4 con sus artefactos)",
+  "fecha": "2026-12-06 02:37:53"
+}

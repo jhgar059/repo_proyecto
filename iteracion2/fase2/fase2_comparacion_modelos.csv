@@ -1,0 +1,4 @@
+modelo,accuracy,precision,recall,f1,auc_roc,pr_auc,fpr,fnr,tpr_al_1pct_fpr,recall_challenge,auc_challenge,tiempo_entrenamiento_s,inferencia_ms_por_archivo_lote,latencia_ms_un_archivo_mediana
+Random Forest,0.9629,0.9703,0.9551,0.9627,0.9942,0.9944,0.0292,0.0449,0.8917,0.5756,0.9406,15501.3,0.1229,35.8673
+XGBoost,0.9671,0.9748,0.959,0.9669,0.9953,0.9956,0.0248,0.041,0.9176,0.5731,0.9497,853.2,0.0175,0.6942
+Red Neuronal Densa,0.9515,0.9616,0.9406,0.951,0.9905,0.991,0.0376,0.0594,0.8354,0.4663,0.9295,504.6,0.0035,82.1084

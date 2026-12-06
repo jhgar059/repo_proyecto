@@ -1,6 +1,6 @@
 # Manifiesto de evidencias — Trabajo de grado: detección de malware con ML y XAI (EMBER2024)
 
-Generado: 2026-11-03 17:42:10 · Entorno: Google Colab · Carpeta base: `/content/drive/MyDrive/trabajo_grado_malware/ember2024`
+Generado: 2026-11-14 04:00:23 · Entorno: Google Colab · Carpeta base: `/content/drive/MyDrive/trabajo_grado_malware/ember2024`
 
 Archivos presentes: **95** · pendientes: **2** · omitidos del zip por tamaño: **0**
 
@@ -14,7 +14,7 @@ Cómo abrir los `.parquet`: `import pandas as pd; df = pd.read_parquet('archivo.
 |---|---|---|---|
 | `cuadro_cumplimiento_metas.csv` | presente | 0.000 | Cuadro de cumplimiento de las metas del anteproyecto. |
 | `entorno_versiones.json` | presente | 0.001 | Versiones de Python y de las bibliotecas de la corrida (incluye el commit de thrember). |
-| `registro_memoria.csv` | presente | 0.022 | Registro del uso de RAM del proceso en cada punto de control (evidencia de que la corrida cabe en Colab). |
+| `registro_memoria.csv` | presente | 0.023 | Registro del uso de RAM del proceso en cada punto de control (evidencia de que la corrida cabe en Colab). |
 | `resultados_para_documento.json` | presente | 0.030 | Consolidado de los resúmenes de todas las fases + configuración usada. |
 
 ## 01_dataset
@@ -138,7 +138,7 @@ Cómo abrir los `.parquet`: `import pandas as pd; df = pd.read_parquet('archivo.
 | `fig_shap_local_malicioso.png` | presente | 0.208 | Explicación local SHAP (waterfall) de un archivo malicioso. |
 | `fig_shap_por_grupo.png` | presente | 0.078 | Aporte de cada grupo de características a las decisiones (SHAP). |
 | `fig_sus_resultados.png` | presente | 0.141 | Puntajes SUS por participante y promedio por ítem (con respuestas reales). |
-| `fig_tiempos_modelos.png` | presente | 0.049 | Tiempo de entrenamiento y latencia de predicción por modelo. |
+| `fig_tiempos_modelos.png` | presente | 0.050 | Tiempo de entrenamiento y latencia de predicción por modelo. |
 
 ## Pendientes
 

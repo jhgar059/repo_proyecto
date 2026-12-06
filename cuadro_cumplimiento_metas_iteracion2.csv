@@ -1,0 +1,8 @@
+Indicador,Meta,Resultado,Cumple
+Reducción de dimensionalidad,>= 90.0 %,98.05 %,True
+F1 conservado tras la selección,>= 99.0 %,99.09 %,True
+F1-score (prueba temporal),>= 0.95,0.9668633816937406,True
+Tasa de falsos positivos,<= 5 %,2.48 %,True
+Cobertura de explicaciones,100 %,100.0 %,True
+"Latencia por archivo (p95, 20 MB)",< 10 s,21.02 s,False
+Usabilidad SUS,>= 70,pendiente,

@@ -1,0 +1,1131 @@
+{
+  "generado": "2026-12-06 02:48:06",
+  "dataset": {
+    "por_split_y_tipo": [
+      {
+        "split": "challenge",
+        "file_type": "Dot_Net",
+        "benignos": 0,
+        "maliciosos": 829,
+        "total": 829
+      },
+      {
+        "split": "challenge",
+        "file_type": "Win32",
+        "benignos": 0,
+        "maliciosos": 3225,
+        "total": 3225
+      },
+      {
+        "split": "challenge",
+        "file_type": "Win64",
+        "benignos": 0,
+        "maliciosos": 814,
+        "total": 814
+      },
+      {
+        "split": "test",
+        "file_type": "Dot_Net",
+        "benignos": 60000,
+        "maliciosos": 60000,
+        "total": 120000
+      },
+      {
+        "split": "test",
+        "file_type": "Win32",
+        "benignos": 360000,
+        "maliciosos": 360000,
+        "total": 720000
+      },
+      {
+        "split": "test",
+        "file_type": "Win64",
+        "benignos": 120000,
+        "maliciosos": 120000,
+        "total": 240000
+      },
+      {
+        "split": "train",
+        "file_type": "Dot_Net",
+        "benignos": 32476,
+        "maliciosos": 32511,
+        "total": 64987
+      },
+      {
+        "split": "train",
+        "file_type": "Win32",
+        "benignos": 195651,
+        "maliciosos": 194841,
+        "total": 390492
+      },
+      {
+        "split": "train",
+        "file_type": "Win64",
+        "benignos": 64820,
+        "maliciosos": 65072,
+        "total": 129892
+      }
+    ],
+    "totales": {
+      "challenge": 4868,
+      "test": 1080000,
+      "train": 585371
+    },
+    "nota": "conteos de archivos únicos por SHA-256 (los .zip de EMBER2024 traen cada registro dos veces)",
+    "duplicados_omitidos_por_zip": {},
+    "duplicados_entre_archivos_del_mismo_split": {
+      "train_Win32.parquet": 0,
+      "test_Win32.parquet": 0,
+      "train_Win64.parquet": 0,
+      "test_Win64.parquet": 0,
+      "train_Dot_Net.parquet": 0,
+      "test_Dot_Net.parquet": 0,
+      "challenge_PE.parquet": 0
+    },
+    "fraccion_train": 0.125,
+    "fraccion_test": 1.0,
+    "n_caracteristicas": 2568,
+    "tipos_pe": [
+      "Win32",
+      "Win64",
+      "Dot_Net"
+    ]
+  },
+  "fase1": {
+    "iteracion": 2,
+    "regla_pct_f1_conservado": 99.0,
+    "n_train_muestreado_fase1a": 585371,
+    "n_muestra_seleccion": 147634,
+    "n_muestra_entrenamiento": 110725,
+    "n_muestra_validacion": 36909,
+    "distribucion_muestra": {
+      "benignos": 73986,
+      "maliciosos": 73648
+    },
+    "duplicados_eliminados": 2339,
+    "no_finitos_corregidos": 0,
+    "n_caracteristicas_originales": 2568,
+    "columnas_constantes_eliminadas": 29,
+    "n_caracteristicas_limpias": 2539,
+    "candidatos_tras_correlacion": 180,
+    "f1_referencia_todas": 0.9535,
+    "K": 50,
+    "f1_K": 0.9449,
+    "pct_f1_conservado": 99.09,
+    "pct_reduccion": 98.05,
+    "cumple_meta_f1_conservado": true,
+    "cumple_meta_reduccion": true,
+    "max_correlacion_abs_entre_seleccionadas": 0.8908,
+    "columnas_seleccionadas": [
+      "f739",
+      "f2478",
+      "f2276",
+      "f2547",
+      "f2474",
+      "f2437",
+      "f743",
+      "f745",
+      "f993",
+      "f2477",
+      "f2546",
+      "f726",
+      "f728",
+      "f518",
+      "f752",
+      "f992",
+      "f747",
+      "f2472",
+      "f2263",
+      "f479",
+      "f1612",
+      "f2520",
+      "f2567",
+      "f503",
+      "f775",
+      "f1",
+      "f595",
+      "f2417",
+      "f982",
+      "f886",
+      "f751",
+      "f123",
+      "f472",
+      "f475",
+      "f981",
+      "f2479",
+      "f2413",
+      "f618",
+      "f967",
+      "f146",
+      "f2473",
+      "f1004",
+      "f702",
+      "f734",
+      "f706",
+      "f774",
+      "f979",
+      "f112",
+      "f483",
+      "f485"
+    ],
+    "nombres_seleccionados": [
+      "header.characteristics.DLL",
+      "authenticode.latest_signing_time",
+      "exports.has_exports",
+      "pefilewarnings.w67_Suspicious flags set for section",
+      "authenticode.empty_program_name",
+      "datadirectories.has_relocs",
+      "header.dll_characteristics.DYNAMIC_BASE",
+      "header.dll_characteristics.NX_COMPAT",
+      "section.overlay.entropy",
+      "authenticode.chain_max_depth",
+      "pefilewarnings.w66_SizeOfHeaders is smaller than AddressOfE",
+      "header.characteristics.RELOCS_STRIPPED",
+      "header.characteristics.LINE_NUMS_STRIPPED",
+      "byteentropy.entropia15_byte15",
+      "header.dll_characteristics.TERMINAL_SERVER_AWARE",
+      "section.overlay.size_ratio",
+      "header.dll_characteristics.NO_SEH",
+      "authenticode.num_certs",
+      "imports.func_hash_1011",
+      "byteentropy.entropia13_byte08",
+      "imports.func_hash_0360",
+      "pefilewarnings.w40_Imported symbols contain entries typical",
+      "pefilewarnings.n_warnings",
+      "byteentropy.entropia15_byte00",
+      "section.max_entropy",
+      "general.entropy",
+      "strings.printabledist_73_'i'",
+      "datadirectories.DEBUG.size",
+      "section.entry_hash_01",
+      "section.entropy_hash_05",
+      "header.dll_characteristics.GUARD_CF",
+      "histogram.byte_0x74",
+      "byteentropy.entropia13_byte01",
+      "byteentropy.entropia13_byte04",
+      "section.entry_hash_00",
+      "authenticode.signing_time_diff",
+      "datadirectories.SECURITY.size",
+      "strings.entropy",
+      "section.props_hash_36",
+      "histogram.byte_0x8B",
+      "authenticode.self_signed",
+      "imports.lib_hash_008",
+      "header.optional.subsystem",
+      "header.characteristics.32BIT_MACHINE",
+      "header.optional.minor_linker_version",
+      "section.n_w",
+      "section.props_hash_48",
+      "histogram.byte_0x69",
+      "byteentropy.entropia13_byte12",
+      "byteentropy.entropia13_byte14"
+    ],
+    "grupos_en_seleccion": {
+      "header": 11,
+      "section": 9,
+      "byteentropy": 7,
+      "authenticode": 6,
+      "pefilewarnings": 4,
+      "imports": 3,
+      "datadirectories": 3,
+      "histogram": 3,
+      "strings": 2,
+      "exports": 1,
+      "general": 1
+    },
+    "curva": [
+      {
+        "K": 5,
+        "f1": 0.8866,
+        "pct_reduccion": 99.81,
+        "pct_f1_conservado": 92.98,
+        "tiempo_s": 6.3
+      },
+      {
+        "K": 10,
+        "f1": 0.8977,
+        "pct_reduccion": 99.61,
+        "pct_f1_conservado": 94.14,
+        "tiempo_s": 7.6
+      },
+      {
+        "K": 15,
+        "f1": 0.9102,
+        "pct_reduccion": 99.42,
+        "pct_f1_conservado": 95.45,
+        "tiempo_s": 11.7
+      },
+      {
+        "K": 20,
+        "f1": 0.9191,
+        "pct_reduccion": 99.22,
+        "pct_f1_conservado": 96.39,
+        "tiempo_s": 16.1
+      },
+      {
+        "K": 30,
+        "f1": 0.9327,
+        "pct_reduccion": 98.83,
+        "pct_f1_conservado": 97.82,
+        "tiempo_s": 23.4
+      },
+      {
+        "K": 40,
+        "f1": 0.9395,
+        "pct_reduccion": 98.44,
+        "pct_f1_conservado": 98.53,
+        "tiempo_s": 27.2
+      },
+      {
+        "K": 50,
+        "f1": 0.9449,
+        "pct_reduccion": 98.05,
+        "pct_f1_conservado": 99.09,
+        "tiempo_s": 33.9
+      },
+      {
+        "K": 75,
+        "f1": 0.9484,
+        "pct_reduccion": 97.08,
+        "pct_f1_conservado": 99.46,
+        "tiempo_s": 37.6
+      },
+      {
+        "K": 100,
+        "f1": 0.951,
+        "pct_reduccion": 96.11,
+        "pct_f1_conservado": 99.73,
+        "tiempo_s": 51.8
+      },
+      {
+        "K": 150,
+        "f1": 0.953,
+        "pct_reduccion": 94.16,
+        "pct_f1_conservado": 99.94,
+        "tiempo_s": 69.1
+      }
+    ],
+    "datasets_reducidos": {
+      "train": {
+        "filas": 548997,
+        "duplicados_eliminados": null,
+        "no_finitos_corregidos": null
+      },
+      "test": {
+        "filas": 539940,
+        "duplicados_eliminados": null,
+        "no_finitos_corregidos": null
+      },
+      "challenge": {
+        "filas": 4868,
+        "duplicados_eliminados": null,
+        "no_finitos_corregidos": null
+      }
+    },
+    "tiempo_ranking_s": 963.9,
+    "tiempo_fase_s": 66.3
+  },
+  "fase2": {
+    "K": 50,
+    "columnas": [
+      "f739",
+      "f2478",
+      "f2276",
+      "f2547",
+      "f2474",
+      "f2437",
+      "f743",
+      "f745",
+      "f993",
+      "f2477",
+      "f2546",
+      "f726",
+      "f728",
+      "f518",
+      "f752",
+      "f992",
+      "f747",
+      "f2472",
+      "f2263",
+      "f479",
+      "f1612",
+      "f2520",
+      "f2567",
+      "f503",
+      "f775",
+      "f1",
+      "f595",
+      "f2417",
+      "f982",
+      "f886",
+      "f751",
+      "f123",
+      "f472",
+      "f475",
+      "f981",
+      "f2479",
+      "f2413",
+      "f618",
+      "f967",
+      "f146",
+      "f2473",
+      "f1004",
+      "f702",
+      "f734",
+      "f706",
+      "f774",
+      "f979",
+      "f112",
+      "f483",
+      "f485"
+    ],
+    "n_train": 548997,
+    "n_test": 539940,
+    "n_challenge": 4868,
+    "balance_train_pct_maliciosos": 49.97,
+    "balance_test_pct_maliciosos": 50.01,
+    "n_folds": 3,
+    "n_iter_busqueda": 20,
+    "resultados": {
+      "Random Forest": {
+        "modelo": "Random Forest",
+        "accuracy": 0.9629440308182391,
+        "precision": 0.9703199783269618,
+        "recall": 0.9551111111111111,
+        "f1": 0.9626554777440982,
+        "auc_roc": 0.9941811641201475,
+        "pr_auc": 0.9943891335241913,
+        "fpr": 0.029221308438912352,
+        "fnr": 0.04488888888888889,
+        "tpr_al_1pct_fpr": 0.8917259259259259,
+        "umbral_1pct_fpr": 0.7480530170320533,
+        "tn": 262052,
+        "fp": 7888,
+        "fn": 12120,
+        "tp": 257880,
+        "recall_challenge": 0.575595727198028,
+        "auc_challenge": 0.9405508316495543,
+        "pr_auc_challenge": 0.503803357194632,
+        "tiempo_entrenamiento_s": 15501.3,
+        "inferencia_ms_por_archivo_lote": 0.12288741916710612,
+        "latencia_ms_un_archivo_mediana": 35.86733341217041,
+        "latencia_ms_un_archivo_p95": 44.264185428619385,
+        "f1_cv": 0.9538,
+        "hiperparametros": {
+          "n_estimators": 350,
+          "min_samples_leaf": 2,
+          "max_features": "sqrt",
+          "max_depth": 30
+        },
+        "tamano_modelo_mb": 256.9,
+        "f1_por_tipo": {
+          "Win32": 0.9633346155034015,
+          "Win64": 0.9670500388383573,
+          "Dot_Net": 0.9498279720746902
+        },
+        "f1_por_semana": {
+          "52": 0.9682571729815824,
+          "53": 0.9704773869346733,
+          "54": 0.9680746121424088,
+          "55": 0.9679905024303922,
+          "56": 0.9691626012621403,
+          "57": 0.9606009642336585,
+          "58": 0.9567591564927858,
+          "59": 0.9563796692106264,
+          "60": 0.9558438067074401,
+          "61": 0.9582338102997968,
+          "62": 0.9626865671641791,
+          "63": 0.9574650042760049
+        },
+        "recall_challenge_por_tipo": {
+          "Win32": 0.546046511627907,
+          "Win64": 0.4656019656019656,
+          "Dot_Net": 0.7985524728588661
+        }
+      },
+      "XGBoost": {
+        "modelo": "XGBoost",
+        "accuracy": 0.9671278290180391,
+        "precision": 0.9748146865388453,
+        "recall": 0.9590407407407407,
+        "f1": 0.9668633816937406,
+        "auc_roc": 0.9953235106704097,
+        "pr_auc": 0.9955959521663098,
+        "fpr": 0.024783285174483218,
+        "fnr": 0.04095925925925926,
+        "tpr_al_1pct_fpr": 0.9175925925925926,
+        "umbral_1pct_fpr": 0.7759019732475281,
+        "tn": 263250,
+        "fp": 6690,
+        "fn": 11059,
+        "tp": 258941,
+        "recall_challenge": 0.5731306491372227,
+        "auc_challenge": 0.9496890065621569,
+        "pr_auc_challenge": 0.509432691519696,
+        "tiempo_entrenamiento_s": 853.2,
+        "inferencia_ms_por_archivo_lote": 0.01749276814603998,
+        "latencia_ms_un_archivo_mediana": 0.6941556930541992,
+        "latencia_ms_un_archivo_p95": 0.8926272392272946,
+        "f1_cv": 0.9592,
+        "hiperparametros": {
+          "subsample": 1.0,
+          "n_estimators": 400,
+          "min_child_weight": 3,
+          "max_depth": 10,
+          "learning_rate": 0.1,
+          "colsample_bytree": 0.5
+        },
+        "tamano_modelo_mb": 3.48,
+        "f1_por_tipo": {
+          "Win32": 0.9679659322014854,
+          "Win64": 0.9711831694336059,
+          "Dot_Net": 0.9516914659371455
+        },
+        "f1_por_semana": {
+          "52": 0.9700257818630198,
+          "53": 0.9716552017746308,
+          "54": 0.9708529214237743,
+          "55": 0.970147582469263,
+          "56": 0.9713211936826093,
+          "57": 0.9633944173126036,
+          "58": 0.9643938045219869,
+          "59": 0.9633163128191347,
+          "60": 0.9649347440303704,
+          "61": 0.9675682949804871,
+          "62": 0.9641269698738383,
+          "63": 0.9606040856686968
+        },
+        "recall_challenge_por_tipo": {
+          "Win32": 0.536124031007752,
+          "Win64": 0.4742014742014742,
+          "Dot_Net": 0.8142340168878166
+        }
+      },
+      "Red Neuronal Densa": {
+        "modelo": "Red Neuronal Densa",
+        "accuracy": 0.9515297996073638,
+        "precision": 0.961617247816193,
+        "recall": 0.9406148148148148,
+        "f1": 0.9510000879980078,
+        "auc_roc": 0.9905010796569332,
+        "pr_auc": 0.9909574490873304,
+        "fpr": 0.03755278950877973,
+        "fnr": 0.05938518518518519,
+        "tpr_al_1pct_fpr": 0.8354481481481482,
+        "umbral_1pct_fpr": 0.8732926845550537,
+        "tn": 259803,
+        "fp": 10137,
+        "fn": 16034,
+        "tp": 253966,
+        "recall_challenge": 0.4663105998356615,
+        "auc_challenge": 0.9294820598009881,
+        "pr_auc_challenge": 0.4169500729787327,
+        "tiempo_entrenamiento_s": 504.6,
+        "inferencia_ms_por_archivo_lote": 0.003487294517799974,
+        "latencia_ms_un_archivo_mediana": 82.10837841033936,
+        "latencia_ms_un_archivo_p95": 142.03076362609863,
+        "f1_cv": null,
+        "hiperparametros": {
+          "arquitectura": "128-64-32-1 (ReLU, dropout 0.3/0.2)",
+          "optimizador": "Adam lr=1e-3",
+          "batch_size": 1024,
+          "epocas_efectivas": 100,
+          "early_stopping": "val_auc, paciencia 8",
+          "validacion": "20 % estratificada y barajada (semilla 42)"
+        },
+        "tamano_modelo_mb": 0.23,
+        "f1_por_tipo": {
+          "Win32": 0.9512654599066263,
+          "Win64": 0.9558872637414012,
+          "Dot_Net": 0.9397258455308839
+        },
+        "f1_por_semana": {
+          "52": 0.9546465395242267,
+          "53": 0.9560793318475496,
+          "54": 0.9552043940212498,
+          "55": 0.9547822182308038,
+          "56": 0.9579235708832907,
+          "57": 0.9495732078106349,
+          "58": 0.9485479586597915,
+          "59": 0.946096487287755,
+          "60": 0.9442315495243677,
+          "61": 0.9485969815539408,
+          "62": 0.95151474320106,
+          "63": 0.9447916431649482
+        },
+        "recall_challenge_por_tipo": {
+          "Win32": 0.3848062015503876,
+          "Win64": 0.4520884520884521,
+          "Dot_Net": 0.7973462002412546
+        }
+      }
+    },
+    "iteracion": 2,
+    "fraccion_busqueda": 0.25,
+    "n_muestra_busqueda": 548997,
+    "espacios_busqueda": {
+      "random_forest": {
+        "n_estimators": [
+          150,
+          250,
+          350
+        ],
+        "max_depth": [
+          15,
+          20,
+          25,
+          30
+        ],
+        "min_samples_leaf": [
+          2,
+          4,
+          6
+        ],
+        "max_features": [
+          "sqrt",
+          0.3,
+          0.5
+        ]
+      },
+      "xgboost": {
+        "n_estimators": [
+          200,
+          400,
+          600,
+          800
+        ],
+        "max_depth": [
+          4,
+          6,
+          8,
+          10
+        ],
+        "learning_rate": [
+          0.03,
+          0.05,
+          0.1,
+          0.2
+        ],
+        "subsample": [
+          0.7,
+          0.8,
+          1.0
+        ],
+        "colsample_bytree": [
+          0.5,
+          0.7,
+          1.0
+        ],
+        "min_child_weight": [
+          1,
+          3,
+          5
+        ]
+      }
+    },
+    "modelo_seleccionado": "XGBoost",
+    "criterio_seleccion": "fpr<=meta -> recall -> f1 -> latencia",
+    "metas": {
+      "f1_minimo": 0.95,
+      "fpr_maximo": 0.05,
+      "latencia_maxima_s": 10.0,
+      "sus_minimo": 70.0,
+      "reduccion_dimensionalidad_minima_pct": 90.0
+    },
+    "cumplimiento_metas_modelo_seleccionado": {
+      "f1": true,
+      "fpr": true,
+      "latencia": true
+    },
+    "tiempo_fase_s": 171.9
+  },
+  "fase3": {
+    "modelo_explicado": "XGBoost",
+    "tecnica_principal": "SHAP (TreeExplainer)",
+    "tecnica_contraste": "LIME (LimeTabularExplainer)",
+    "escala_shap": "log-odds",
+    "n_archivos_explicados": 2000,
+    "shap_aproximado": false,
+    "cobertura_explicacion_pct": 100.0,
+    "error_fidelidad_shap": 0.0,
+    "ms_por_explicacion_shap": 10.93,
+    "ms_por_explicacion_lime_mediana": 612.5,
+    "acuerdo_shap_lime_jaccard_top5": 0.0767,
+    "n_instancias_acuerdo": 100,
+    "top_10_global": [
+      {
+        "columna": "f739",
+        "nombre": "header.characteristics.DLL",
+        "grupo": "header",
+        "shap_medio_abs": 1.0450199842453003
+      },
+      {
+        "columna": "f2547",
+        "nombre": "pefilewarnings.w67_Suspicious flags set for section",
+        "grupo": "pefilewarnings",
+        "shap_medio_abs": 0.7204800248146057
+      },
+      {
+        "columna": "f2413",
+        "nombre": "datadirectories.SECURITY.size",
+        "grupo": "datadirectories",
+        "shap_medio_abs": 0.5929499864578247
+      },
+      {
+        "columna": "f2478",
+        "nombre": "authenticode.latest_signing_time",
+        "grupo": "authenticode",
+        "shap_medio_abs": 0.48618999123573303
+      },
+      {
+        "columna": "f2417",
+        "nombre": "datadirectories.DEBUG.size",
+        "grupo": "datadirectories",
+        "shap_medio_abs": 0.4233900010585785
+      },
+      {
+        "columna": "f2477",
+        "nombre": "authenticode.chain_max_depth",
+        "grupo": "authenticode",
+        "shap_medio_abs": 0.36021000146865845
+      },
+      {
+        "columna": "f993",
+        "nombre": "section.overlay.entropy",
+        "grupo": "section",
+        "shap_medio_abs": 0.3465000092983246
+      },
+      {
+        "columna": "f706",
+        "nombre": "header.optional.minor_linker_version",
+        "grupo": "header",
+        "shap_medio_abs": 0.30195000767707825
+      },
+      {
+        "columna": "f2276",
+        "nombre": "exports.has_exports",
+        "grupo": "exports",
+        "shap_medio_abs": 0.2953599989414215
+      },
+      {
+        "columna": "f992",
+        "nombre": "section.overlay.size_ratio",
+        "grupo": "section",
+        "shap_medio_abs": 0.29082998633384705
+      }
+    ],
+    "aporte_por_grupo": {
+      "header": 2.0954999923706055,
+      "section": 1.6380599737167358,
+      "pefilewarnings": 1.221940040588379,
+      "datadirectories": 1.213629961013794,
+      "authenticode": 1.1429500579833984,
+      "byteentropy": 0.9417399764060974,
+      "histogram": 0.5728099942207336,
+      "strings": 0.378710001707077,
+      "exports": 0.2953599989414215,
+      "imports": 0.2911199927330017,
+      "general": 0.20054000616073608
+    },
+    "valor_base": -0.002148884581401944,
+    "ejemplo_malicioso": {
+      "indice_prueba": 404471,
+      "probabilidad": 0.9995123147964478,
+      "explicacion": [
+        "Una de sus partes está marcada para poder modificarse y ejecutarse al mismo tiempo, algo poco habitual en programas normales y típico de código empaquetado. Para el sistema, esto aumentó la sospecha mucho.",
+        "Los datos añadidos al final ocupan el 72,1 % del archivo. Para el sistema, esto aumentó la sospecha un poco.",
+        "Es un programa ejecutable (.exe), no una biblioteca (DLL). Para el sistema, esto aumentó la sospecha ligeramente.",
+        "No incluye tabla de reubicaciones. Para el sistema, esto aumentó la sospecha ligeramente.",
+        "Tiene datos añadidos al final del archivo, poco desordenados (entropía 3.3 de 8). Para el sistema, esto aumentó la sospecha ligeramente."
+      ],
+      "factores": [
+        {
+          "caracteristica": "f2547",
+          "nombre": "pefilewarnings.w67_Suspicious flags set for section",
+          "grupo": "pefilewarnings",
+          "valor": 1.0,
+          "aporte_shap": 2.308,
+          "efecto": "aumenta la sospecha",
+          "nombre_amigable": "Una parte se puede modificar y ejecutar a la vez",
+          "observacion": "Una de sus partes está marcada para poder modificarse y ejecutarse al mismo tiempo, algo poco habitual en programas normales y típico de código empaquetado.",
+          "efecto_corto": "hace desconfiar",
+          "peso": "mucho",
+          "termino": "sección",
+          "explicacion": "Una de sus partes está marcada para poder modificarse y ejecutarse al mismo tiempo, algo poco habitual en programas normales y típico de código empaquetado. Para el sistema, esto aumentó la sospecha mucho."
+        },
+        {
+          "caracteristica": "f992",
+          "nombre": "section.overlay.size_ratio",
+          "grupo": "section",
+          "valor": 0.7209051847457886,
+          "aporte_shap": 0.9088,
+          "efecto": "aumenta la sospecha",
+          "nombre_amigable": "Tamaño de los datos añadidos al final",
+          "observacion": "Los datos añadidos al final ocupan el 72,1 % del archivo.",
+          "efecto_corto": "hace desconfiar",
+          "peso": "un poco",
+          "termino": "datos añadidos (overlay)",
+          "explicacion": "Los datos añadidos al final ocupan el 72,1 % del archivo. Para el sistema, esto aumentó la sospecha un poco."
+        },
+        {
+          "caracteristica": "f739",
+          "nombre": "header.characteristics.DLL",
+          "grupo": "header",
+          "valor": 0.0,
+          "aporte_shap": 0.6944,
+          "efecto": "aumenta la sospecha",
+          "nombre_amigable": "Tipo de archivo (programa o biblioteca)",
+          "observacion": "Es un programa ejecutable (.exe), no una biblioteca (DLL).",
+          "efecto_corto": "hace desconfiar",
+          "peso": "ligeramente",
+          "termino": "biblioteca (DLL)",
+          "explicacion": "Es un programa ejecutable (.exe), no una biblioteca (DLL). Para el sistema, esto aumentó la sospecha ligeramente."
+        },
+        {
+          "caracteristica": "f2437",
+          "nombre": "datadirectories.has_relocs",
+          "grupo": "datadirectories",
+          "valor": 0.0,
+          "aporte_shap": 0.6107,
+          "efecto": "aumenta la sospecha",
+          "nombre_amigable": "Tabla de reubicaciones",
+          "observacion": "No incluye tabla de reubicaciones.",
+          "efecto_corto": "hace desconfiar",
+          "peso": "ligeramente",
+          "termino": "reubicaciones",
+          "explicacion": "No incluye tabla de reubicaciones. Para el sistema, esto aumentó la sospecha ligeramente."
+        },
+        {
+          "caracteristica": "f993",
+          "nombre": "section.overlay.entropy",
+          "grupo": "section",
+          "valor": 3.339193820953369,
+          "aporte_shap": 0.5855,
+          "efecto": "aumenta la sospecha",
+          "nombre_amigable": "Datos añadidos al final del archivo",
+          "observacion": "Tiene datos añadidos al final del archivo, poco desordenados (entropía 3.3 de 8).",
+          "efecto_corto": "hace desconfiar",
+          "peso": "ligeramente",
+          "termino": "datos añadidos (overlay)",
+          "explicacion": "Tiene datos añadidos al final del archivo, poco desordenados (entropía 3.3 de 8). Para el sistema, esto aumentó la sospecha ligeramente."
+        }
+      ]
+    },
+    "ejemplo_benigno": {
+      "indice_prueba": 157877,
+      "probabilidad": 0.00039400788955390453,
+      "explicacion": [
+        "Reserva unos 12 KB para la firma digital. Para el sistema, esto redujo la sospecha mucho.",
+        "El 6,5 % de su contenido tiene un nivel de desorden muy alto (franja 13 de 15). Para el sistema, esto redujo la sospecha mucho.",
+        "Es una biblioteca (DLL): un archivo que otros programas usan y que no se abre solo. Para el sistema, esto redujo la sospecha mucho.",
+        "Tiene firma digital con sello de fecha del 20/10/2024. Para el sistema, esto redujo la sospecha mucho.",
+        "Incluye información de depuración, la que suelen dejar los compiladores al generar el programa. Para el sistema, esto redujo la sospecha mucho."
+      ],
+      "factores": [
+        {
+          "caracteristica": "f2413",
+          "nombre": "datadirectories.SECURITY.size",
+          "grupo": "datadirectories",
+          "valor": 12128.0,
+          "aporte_shap": -1.2404,
+          "efecto": "reduce la sospecha",
+          "nombre_amigable": "Espacio reservado para la firma digital",
+          "observacion": "Reserva unos 12 KB para la firma digital.",
+          "efecto_corto": "hace confiar",
+          "peso": "mucho",
+          "termino": "firma digital",
+          "explicacion": "Reserva unos 12 KB para la firma digital. Para el sistema, esto redujo la sospecha mucho."
+        },
+        {
+          "caracteristica": "f483",
+          "nombre": "byteentropy.entropia13_byte12",
+          "grupo": "byteentropy",
+          "valor": 0.06498939543962479,
+          "aporte_shap": -1.0316,
+          "efecto": "reduce la sospecha",
+          "nombre_amigable": "Contenido con desorden muy alto (franja 13 de 15)",
+          "observacion": "El 6,5 % de su contenido tiene un nivel de desorden muy alto (franja 13 de 15).",
+          "efecto_corto": "hace confiar",
+          "peso": "mucho",
+          "termino": "entropía",
+          "explicacion": "El 6,5 % de su contenido tiene un nivel de desorden muy alto (franja 13 de 15). Para el sistema, esto redujo la sospecha mucho."
+        },
+        {
+          "caracteristica": "f739",
+          "nombre": "header.characteristics.DLL",
+          "grupo": "header",
+          "valor": 1.0,
+          "aporte_shap": -1.0191,
+          "efecto": "reduce la sospecha",
+          "nombre_amigable": "Tipo de archivo (programa o biblioteca)",
+          "observacion": "Es una biblioteca (DLL): un archivo que otros programas usan y que no se abre solo.",
+          "efecto_corto": "hace confiar",
+          "peso": "mucho",
+          "termino": "biblioteca (DLL)",
+          "explicacion": "Es una biblioteca (DLL): un archivo que otros programas usan y que no se abre solo. Para el sistema, esto redujo la sospecha mucho."
+        },
+        {
+          "caracteristica": "f2478",
+          "nombre": "authenticode.latest_signing_time",
+          "grupo": "authenticode",
+          "valor": 1729394944.0,
+          "aporte_shap": -1.0074,
+          "efecto": "reduce la sospecha",
+          "nombre_amigable": "Firma digital (fecha de la firma)",
+          "observacion": "Tiene firma digital con sello de fecha del 20/10/2024.",
+          "efecto_corto": "hace confiar",
+          "peso": "mucho",
+          "termino": "firma digital",
+          "explicacion": "Tiene firma digital con sello de fecha del 20/10/2024. Para el sistema, esto redujo la sospecha mucho."
+        },
+        {
+          "caracteristica": "f2417",
+          "nombre": "datadirectories.DEBUG.size",
+          "grupo": "datadirectories",
+          "valor": 84.0,
+          "aporte_shap": -0.9527,
+          "efecto": "reduce la sospecha",
+          "nombre_amigable": "Información de depuración",
+          "observacion": "Incluye información de depuración, la que suelen dejar los compiladores al generar el programa.",
+          "efecto_corto": "hace confiar",
+          "peso": "mucho",
+          "termino": "información de depuración",
+          "explicacion": "Incluye información de depuración, la que suelen dejar los compiladores al generar el programa. Para el sistema, esto redujo la sospecha mucho."
+        }
+      ]
+    },
+    "traduccion": {
+      "modulo": "fase3/traduccion_amigable.py",
+      "caracteristicas_con_ficha": 30,
+      "terminos_glosario": [
+        "biblioteca (DLL)",
+        "datos añadidos (overlay)",
+        "encabezado",
+        "entropía",
+        "exportaciones",
+        "firma digital",
+        "huella numérica (hashing)",
+        "información de depuración",
+        "programa empaquetado",
+        "protecciones del sistema (ASLR/DEP)",
+        "reubicaciones",
+        "sección"
+      ]
+    },
+    "acierto_en_muestra_explicada": 0.969
+  },
+  "fase4_pruebas": {
+    "pruebas_funcionales": [
+      {
+        "codigo": "PF-01",
+        "descripcion": "PE válido: veredicto, probabilidad y factores",
+        "resultado": "PASA",
+        "detalle": "veredicto=MALICIOSO p=0.9357 factores=5"
+      },
+      {
+        "codigo": "PF-02",
+        "descripcion": "PE con indicadores sospechosos se analiza sin error",
+        "resultado": "PASA",
+        "detalle": "p=0.6675 riesgo=MEDIO"
+      },
+      {
+        "codigo": "PF-03",
+        "descripcion": "Archivo no PE: se rechaza por extensión y por contenido",
+        "resultado": "PASA",
+        "detalle": "No se admite el tipo de archivo '.txt'. El sistema solo anal | El contenido del archivo no corresponde a un ejecutable de W"
+      },
+      {
+        "codigo": "PF-04",
+        "descripcion": "Archivo vacío: error controlado",
+        "resultado": "PASA",
+        "detalle": "El archivo está vacío. Seleccione un archivo válido."
+      },
+      {
+        "codigo": "PF-05",
+        "descripcion": "Archivo mayor al límite: rechazo controlado",
+        "resultado": "PASA",
+        "detalle": "El archivo supera el límite de 5 MB permitido para el análisis."
+      },
+      {
+        "codigo": "PF-06",
+        "descripcion": "Determinismo: mismo archivo, mismo resultado",
+        "resultado": "PASA",
+        "detalle": ""
+      },
+      {
+        "codigo": "PF-07",
+        "descripcion": "Latencia extremo a extremo < 10 s (archivo de 5 MB, el límite de la interfaz)",
+        "resultado": "PASA",
+        "detalle": "4005.9 ms"
+      },
+      {
+        "codigo": "PF-08",
+        "descripcion": "Coherencia con ejemplos etiquetados de EMBER2024 (exploratoria, sin umbral)",
+        "resultado": "INFORMATIVA",
+        "detalle": "4/6 coinciden con la etiqueta real"
+      },
+      {
+        "codigo": "PF-09",
+        "descripcion": "La interfaz Gradio se construye sin errores",
+        "resultado": "PASA",
+        "detalle": "Blocks"
+      }
+    ],
+    "n_pasan": 8,
+    "n_total": 8,
+    "n_exploratorias": 1,
+    "limite_interfaz_mb": 5.0,
+    "rendimiento": [
+      {
+        "tamano": "0.1 MB",
+        "extraccion_ms_p50": 141.3,
+        "prediccion_ms_p50": 52.1,
+        "total_ms_p50": 197.8,
+        "total_ms_p95": 232.3,
+        "total_ms_max": 295.5,
+        "cumple_meta": true
+      },
+      {
+        "tamano": "1 MB",
+        "extraccion_ms_p50": 790.3,
+        "prediccion_ms_p50": 22.3,
+        "total_ms_p50": 813.6,
+        "total_ms_p95": 1468.5,
+        "total_ms_max": 1532.2,
+        "cumple_meta": true
+      },
+      {
+        "tamano": "5 MB",
+        "extraccion_ms_p50": 3973.1,
+        "prediccion_ms_p50": 22.2,
+        "total_ms_p50": 4010.3,
+        "total_ms_p95": 6214.6,
+        "total_ms_max": 6251.7,
+        "cumple_meta": true
+      },
+      {
+        "tamano": "20 MB",
+        "extraccion_ms_p50": 18204.6,
+        "prediccion_ms_p50": 22.5,
+        "total_ms_p50": 18227.3,
+        "total_ms_p95": 21015.8,
+        "total_ms_max": 24868.0,
+        "cumple_meta": false
+      }
+    ],
+    "repeticiones": 20,
+    "meta_latencia_s": 10.0,
+    "entorno": "Google Colab (CPU)",
+    "modelo_evaluado": "XGBoost",
+    "n_caracteristicas": 50
+  },
+  "fase4_sus": {
+    "n_participantes": 0,
+    "version_sus": "positiva",
+    "estado": "pendiente: sin respuestas reales"
+  },
+  "configuracion": {
+    "RANDOM_STATE": 42,
+    "TIPOS_PE": [
+      "Win32",
+      "Win64",
+      "Dot_Net"
+    ],
+    "FRACCION_TRAIN": 0.125,
+    "FRACCION_TEST": 1.0,
+    "FRACCION_CHALLENGE": 1.0,
+    "BORRAR_ZIP_TRAS_PROCESAR": true,
+    "RUTA_ZIPS_LOCAL": null,
+    "N_MUESTRA_SELECCION": 150000,
+    "TOP_PRELIMINAR": 200,
+    "UMBRAL_CORRELACION": 0.9,
+    "VALORES_K": [
+      5,
+      10,
+      15,
+      20,
+      30,
+      40,
+      50,
+      75,
+      100,
+      150
+    ],
+    "N_FOLDS": 3,
+    "N_JOBS": 2,
+    "METAS": {
+      "f1_minimo": 0.95,
+      "fpr_maximo": 0.05,
+      "latencia_maxima_s": 10.0,
+      "sus_minimo": 70.0,
+      "reduccion_dimensionalidad_minima_pct": 90.0
+    },
+    "N_MUESTRA_SHAP": 2000,
+    "N_INSTANCIAS_ACUERDO": 100,
+    "FILAS_MUESTRA_CSV": 5000,
+    "EXPORTAR_CSV_COMPLETO": false,
+    "LIMITE_MB_MODELO_EN_ZIP": 150,
+    "LOTE_FILAS_LECTURA": 10000,
+    "META_F1_CONSERVADO": 99.0,
+    "N_ITER_BUSQUEDA": 20,
+    "FRACCION_BUSQUEDA": 0.25,
+    "ESPACIO_RF": {
+      "n_estimators": [
+        150,
+        250,
+        350
+      ],
+      "max_depth": [
+        15,
+        20,
+        25,
+        30
+      ],
+      "min_samples_leaf": [
+        2,
+        4,
+        6
+      ],
+      "max_features": [
+        "sqrt",
+        0.3,
+        0.5
+      ]
+    },
+    "ESPACIO_XGB": {
+      "n_estimators": [
+        200,
+        400,
+        600,
+        800
+      ],
+      "max_depth": [
+        4,
+        6,
+        8,
+        10
+      ],
+      "learning_rate": [
+        0.03,
+        0.05,
+        0.1,
+        0.2
+      ],
+      "subsample": [
+        0.7,
+        0.8,
+        1.0
+      ],
+      "colsample_bytree": [
+        0.5,
+        0.7,
+        1.0
+      ],
+      "min_child_weight": [
+        1,
+        3,
+        5
+      ]
+    }
+  }
+}

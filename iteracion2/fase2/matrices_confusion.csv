@@ -1,0 +1,4 @@
+modelo,verdaderos_negativos,falsos_positivos,falsos_negativos,verdaderos_positivos,n_test,fpr_pct,fnr_pct,accuracy_pct
+Random Forest,262052,7888,12120,257880,539940,2.9221,4.4889,96.2944
+XGBoost,263250,6690,11059,258941,539940,2.4783,4.0959,96.7128
+Red Neuronal Densa,259803,10137,16034,253966,539940,3.7553,5.9385,95.153

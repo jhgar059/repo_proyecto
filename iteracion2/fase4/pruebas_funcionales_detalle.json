@@ -1,0 +1,426 @@
+{
+  "PF-01": {
+    "probabilidad_malware": 0.9357,
+    "veredicto": "MALICIOSO",
+    "nivel_riesgo": "ALTO",
+    "recomendacion": "No abra ni ejecute este archivo. Elimínelo y, si lo recibió por correo o mensajería, reporte al remitente como sospechoso.",
+    "factores": [
+      {
+        "caracteristica": "f739",
+        "nombre": "header.characteristics.DLL",
+        "grupo": "header",
+        "valor": 0.0,
+        "aporte_shap": 0.8984,
+        "efecto": "aumenta la sospecha",
+        "nombre_amigable": "Tipo de archivo (programa o biblioteca)",
+        "observacion": "Es un programa ejecutable (.exe), no una biblioteca (DLL).",
+        "efecto_corto": "hace desconfiar",
+        "peso": "mucho",
+        "termino": "biblioteca (DLL)",
+        "explicacion": "Es un programa ejecutable (.exe), no una biblioteca (DLL). Para el sistema, esto aumentó la sospecha mucho."
+      },
+      {
+        "caracteristica": "f2417",
+        "nombre": "datadirectories.DEBUG.size",
+        "grupo": "datadirectories",
+        "valor": 0.0,
+        "aporte_shap": 0.5453,
+        "efecto": "aumenta la sospecha",
+        "nombre_amigable": "Información de depuración",
+        "observacion": "No incluye información de depuración.",
+        "efecto_corto": "hace desconfiar",
+        "peso": "un poco",
+        "termino": "información de depuración",
+        "explicacion": "No incluye información de depuración. Para el sistema, esto aumentó la sospecha un poco."
+      },
+      {
+        "caracteristica": "f618",
+        "nombre": "strings.entropy",
+        "grupo": "strings",
+        "valor": 4.813925266265869,
+        "aporte_shap": -0.3542,
+        "efecto": "reduce la sospecha",
+        "nombre_amigable": "Variedad de los textos internos",
+        "observacion": "Los textos legibles que contiene tienen entropía 4.8: mientras más alta, más variados o aleatorios son sus caracteres.",
+        "efecto_corto": "hace confiar",
+        "peso": "un poco",
+        "termino": "entropía",
+        "explicacion": "Los textos legibles que contiene tienen entropía 4.8: mientras más alta, más variados o aleatorios son sus caracteres. Para el sistema, esto redujo la sospecha un poco."
+      },
+      {
+        "caracteristica": "f503",
+        "nombre": "byteentropy.entropia15_byte00",
+        "grupo": "byteentropy",
+        "valor": 0.0,
+        "aporte_shap": -0.3415,
+        "efecto": "reduce la sospecha",
+        "nombre_amigable": "Contenido con desorden muy alto (franja 15 de 15)",
+        "observacion": "El 0,0 % de su contenido tiene un nivel de desorden muy alto (franja 15 de 15).",
+        "efecto_corto": "hace confiar",
+        "peso": "un poco",
+        "termino": "entropía",
+        "explicacion": "El 0,0 % de su contenido tiene un nivel de desorden muy alto (franja 15 de 15). Para el sistema, esto redujo la sospecha un poco."
+      },
+      {
+        "caracteristica": "f2547",
+        "nombre": "pefilewarnings.w67_Suspicious flags set for section",
+        "grupo": "pefilewarnings",
+        "valor": 0.0,
+        "aporte_shap": -0.334,
+        "efecto": "reduce la sospecha",
+        "nombre_amigable": "Una parte se puede modificar y ejecutar a la vez",
+        "observacion": "Ninguna de sus partes está marcada para modificarse y ejecutarse a la vez, como es normal.",
+        "efecto_corto": "hace confiar",
+        "peso": "un poco",
+        "termino": "sección",
+        "explicacion": "Ninguna de sus partes está marcada para modificarse y ejecutarse a la vez, como es normal. Para el sistema, esto redujo la sospecha un poco."
+      }
+    ],
+    "glosario": [
+      {
+        "termino": "biblioteca (DLL)",
+        "definicion": "Archivo con funciones que otros programas usan; no se abre solo. Un programa (.exe) sí se ejecuta directamente."
+      },
+      {
+        "termino": "información de depuración",
+        "definicion": "Datos que deja el compilador para que los programadores puedan revisar errores. Es habitual en software hecho con herramientas estándar."
+      },
+      {
+        "termino": "entropía",
+        "definicion": "Medida de qué tan 'desordenados' están los datos. Es alta cuando el contenido está comprimido o cifrado, algo que el malware usa para esconder su código, aunque algunos programas legítimos también lo hacen."
+      },
+      {
+        "termino": "sección",
+        "definicion": "Cada una de las partes en que se divide un programa (código, datos, recursos). Cada parte tiene permisos: leerse, escribirse o ejecutarse."
+      }
+    ],
+    "modelo": "XGBoost",
+    "latencia_ms": 22.2,
+    "nombre_archivo": "pe_minimo.exe",
+    "tamano_bytes": 2048,
+    "es_pe": true,
+    "sha256": "e257e1fbddfae96ea739d6ba920f23473650b431ed21fedd81853973871a1f23",
+    "advertencias": [],
+    "latencia_total_ms": 34.0
+  },
+  "PF-02": {
+    "probabilidad_malware": 0.6675,
+    "veredicto": "MALICIOSO",
+    "nivel_riesgo": "MEDIO",
+    "recomendacion": "Evite ejecutarlo. Verifíquelo con un segundo antivirus o en un servicio como VirusTotal antes de usarlo.",
+    "factores": [
+      {
+        "caracteristica": "f739",
+        "nombre": "header.characteristics.DLL",
+        "grupo": "header",
+        "valor": 0.0,
+        "aporte_shap": 0.9149,
+        "efecto": "aumenta la sospecha",
+        "nombre_amigable": "Tipo de archivo (programa o biblioteca)",
+        "observacion": "Es un programa ejecutable (.exe), no una biblioteca (DLL).",
+        "efecto_corto": "hace desconfiar",
+        "peso": "mucho",
+        "termino": "biblioteca (DLL)",
+        "explicacion": "Es un programa ejecutable (.exe), no una biblioteca (DLL). Para el sistema, esto aumentó la sospecha mucho."
+      },
+      {
+        "caracteristica": "f775",
+        "nombre": "section.max_entropy",
+        "grupo": "section",
+        "valor": 1.903504490852356,
+        "aporte_shap": -0.655,
+        "efecto": "reduce la sospecha",
+        "nombre_amigable": "Parte más desordenada del archivo",
+        "observacion": "Su parte más desordenada tiene entropía 1.9 de 8: poco desordenado.",
+        "efecto_corto": "hace confiar",
+        "peso": "mucho",
+        "termino": "entropía",
+        "explicacion": "Su parte más desordenada tiene entropía 1.9 de 8: poco desordenado. Para el sistema, esto redujo la sospecha mucho."
+      },
+      {
+        "caracteristica": "f2417",
+        "nombre": "datadirectories.DEBUG.size",
+        "grupo": "datadirectories",
+        "valor": 0.0,
+        "aporte_shap": 0.461,
+        "efecto": "aumenta la sospecha",
+        "nombre_amigable": "Información de depuración",
+        "observacion": "No incluye información de depuración.",
+        "efecto_corto": "hace desconfiar",
+        "peso": "un poco",
+        "termino": "información de depuración",
+        "explicacion": "No incluye información de depuración. Para el sistema, esto aumentó la sospecha un poco."
+      },
+      {
+        "caracteristica": "f1",
+        "nombre": "general.entropy",
+        "grupo": "general",
+        "valor": 1.408755898475647,
+        "aporte_shap": -0.4487,
+        "efecto": "reduce la sospecha",
+        "nombre_amigable": "Desorden del archivo completo",
+        "observacion": "El archivo completo tiene entropía 1.4 de 8: poco desordenado.",
+        "efecto_corto": "hace confiar",
+        "peso": "un poco",
+        "termino": "entropía",
+        "explicacion": "El archivo completo tiene entropía 1.4 de 8: poco desordenado. Para el sistema, esto redujo la sospecha un poco."
+      },
+      {
+        "caracteristica": "f503",
+        "nombre": "byteentropy.entropia15_byte00",
+        "grupo": "byteentropy",
+        "valor": 0.0,
+        "aporte_shap": -0.4298,
+        "efecto": "reduce la sospecha",
+        "nombre_amigable": "Contenido con desorden muy alto (franja 15 de 15)",
+        "observacion": "El 0,0 % de su contenido tiene un nivel de desorden muy alto (franja 15 de 15).",
+        "efecto_corto": "hace confiar",
+        "peso": "un poco",
+        "termino": "entropía",
+        "explicacion": "El 0,0 % de su contenido tiene un nivel de desorden muy alto (franja 15 de 15). Para el sistema, esto redujo la sospecha un poco."
+      }
+    ],
+    "glosario": [
+      {
+        "termino": "biblioteca (DLL)",
+        "definicion": "Archivo con funciones que otros programas usan; no se abre solo. Un programa (.exe) sí se ejecuta directamente."
+      },
+      {
+        "termino": "entropía",
+        "definicion": "Medida de qué tan 'desordenados' están los datos. Es alta cuando el contenido está comprimido o cifrado, algo que el malware usa para esconder su código, aunque algunos programas legítimos también lo hacen."
+      },
+      {
+        "termino": "información de depuración",
+        "definicion": "Datos que deja el compilador para que los programadores puedan revisar errores. Es habitual en software hecho con herramientas estándar."
+      }
+    ],
+    "modelo": "XGBoost",
+    "latencia_ms": 22.8,
+    "nombre_archivo": "pe_sospechoso.exe",
+    "tamano_bytes": 2048,
+    "es_pe": true,
+    "sha256": "07dfc27b71d12c1e669513d2277c1aecfafe7b3e8503df8c621a1a4144d2da23",
+    "advertencias": [],
+    "latencia_total_ms": 28.0
+  },
+  "PF-03": {
+    "error": "No se admite el tipo de archivo '.txt'. El sistema solo analiza programas y bibliotecas de Windows (.exe, .dll y formatos similares), que es el tipo de archivo con el que se entrenó el modelo. Para documentos, imágenes, comprimidos u otros tipos de archivo use su antivirus."
+  },
+  "PF-03b": {
+    "error": "El contenido del archivo no corresponde a un ejecutable de Windows (no tiene la firma PE), aunque su extensión lo sugiera. El sistema solo analiza programas y bibliotecas de Windows (.exe, .dll y formatos similares), que es el tipo de archivo con el que se entrenó el modelo. Para documentos, imágenes, comprimidos u otros tipos de archivo use su antivirus."
+  },
+  "PF-04": {
+    "error": "El archivo está vacío. Seleccione un archivo válido."
+  },
+  "PF-05": {
+    "error": "El archivo supera el límite de 5 MB permitido para el análisis."
+  },
+  "PF-06": {
+    "probabilidad_malware": 0.6675,
+    "veredicto": "MALICIOSO",
+    "nivel_riesgo": "MEDIO",
+    "recomendacion": "Evite ejecutarlo. Verifíquelo con un segundo antivirus o en un servicio como VirusTotal antes de usarlo.",
+    "factores": [
+      {
+        "caracteristica": "f739",
+        "nombre": "header.characteristics.DLL",
+        "grupo": "header",
+        "valor": 0.0,
+        "aporte_shap": 0.9149,
+        "efecto": "aumenta la sospecha",
+        "nombre_amigable": "Tipo de archivo (programa o biblioteca)",
+        "observacion": "Es un programa ejecutable (.exe), no una biblioteca (DLL).",
+        "efecto_corto": "hace desconfiar",
+        "peso": "mucho",
+        "termino": "biblioteca (DLL)",
+        "explicacion": "Es un programa ejecutable (.exe), no una biblioteca (DLL). Para el sistema, esto aumentó la sospecha mucho."
+      },
+      {
+        "caracteristica": "f775",
+        "nombre": "section.max_entropy",
+        "grupo": "section",
+        "valor": 1.903504490852356,
+        "aporte_shap": -0.655,
+        "efecto": "reduce la sospecha",
+        "nombre_amigable": "Parte más desordenada del archivo",
+        "observacion": "Su parte más desordenada tiene entropía 1.9 de 8: poco desordenado.",
+        "efecto_corto": "hace confiar",
+        "peso": "mucho",
+        "termino": "entropía",
+        "explicacion": "Su parte más desordenada tiene entropía 1.9 de 8: poco desordenado. Para el sistema, esto redujo la sospecha mucho."
+      },
+      {
+        "caracteristica": "f2417",
+        "nombre": "datadirectories.DEBUG.size",
+        "grupo": "datadirectories",
+        "valor": 0.0,
+        "aporte_shap": 0.461,
+        "efecto": "aumenta la sospecha",
+        "nombre_amigable": "Información de depuración",
+        "observacion": "No incluye información de depuración.",
+        "efecto_corto": "hace desconfiar",
+        "peso": "un poco",
+        "termino": "información de depuración",
+        "explicacion": "No incluye información de depuración. Para el sistema, esto aumentó la sospecha un poco."
+      },
+      {
+        "caracteristica": "f1",
+        "nombre": "general.entropy",
+        "grupo": "general",
+        "valor": 1.408755898475647,
+        "aporte_shap": -0.4487,
+        "efecto": "reduce la sospecha",
+        "nombre_amigable": "Desorden del archivo completo",
+        "observacion": "El archivo completo tiene entropía 1.4 de 8: poco desordenado.",
+        "efecto_corto": "hace confiar",
+        "peso": "un poco",
+        "termino": "entropía",
+        "explicacion": "El archivo completo tiene entropía 1.4 de 8: poco desordenado. Para el sistema, esto redujo la sospecha un poco."
+      },
+      {
+        "caracteristica": "f503",
+        "nombre": "byteentropy.entropia15_byte00",
+        "grupo": "byteentropy",
+        "valor": 0.0,
+        "aporte_shap": -0.4298,
+        "efecto": "reduce la sospecha",
+        "nombre_amigable": "Contenido con desorden muy alto (franja 15 de 15)",
+        "observacion": "El 0,0 % de su contenido tiene un nivel de desorden muy alto (franja 15 de 15).",
+        "efecto_corto": "hace confiar",
+        "peso": "un poco",
+        "termino": "entropía",
+        "explicacion": "El 0,0 % de su contenido tiene un nivel de desorden muy alto (franja 15 de 15). Para el sistema, esto redujo la sospecha un poco."
+      }
+    ],
+    "glosario": [
+      {
+        "termino": "biblioteca (DLL)",
+        "definicion": "Archivo con funciones que otros programas usan; no se abre solo. Un programa (.exe) sí se ejecuta directamente."
+      },
+      {
+        "termino": "entropía",
+        "definicion": "Medida de qué tan 'desordenados' están los datos. Es alta cuando el contenido está comprimido o cifrado, algo que el malware usa para esconder su código, aunque algunos programas legítimos también lo hacen."
+      },
+      {
+        "termino": "información de depuración",
+        "definicion": "Datos que deja el compilador para que los programadores puedan revisar errores. Es habitual en software hecho con herramientas estándar."
+      }
+    ],
+    "modelo": "XGBoost",
+    "latencia_ms": 22.4,
+    "nombre_archivo": "pe_sospechoso.exe",
+    "tamano_bytes": 2048,
+    "es_pe": true,
+    "sha256": "07dfc27b71d12c1e669513d2277c1aecfafe7b3e8503df8c621a1a4144d2da23",
+    "advertencias": [],
+    "latencia_total_ms": 27.1
+  },
+  "PF-07": {
+    "probabilidad_malware": 0.9663,
+    "veredicto": "MALICIOSO",
+    "nivel_riesgo": "ALTO",
+    "recomendacion": "No abra ni ejecute este archivo. Elimínelo y, si lo recibió por correo o mensajería, reporte al remitente como sospechoso.",
+    "factores": [
+      {
+        "caracteristica": "f993",
+        "nombre": "section.overlay.entropy",
+        "grupo": "section",
+        "valor": 7.999963283538818,
+        "aporte_shap": -0.809,
+        "efecto": "reduce la sospecha",
+        "nombre_amigable": "Datos añadidos al final del archivo",
+        "observacion": "Tiene datos añadidos al final del archivo, muy desordenados: parecen comprimidos o cifrados (entropía 8.0 de 8).",
+        "efecto_corto": "hace confiar",
+        "peso": "mucho",
+        "termino": "datos añadidos (overlay)",
+        "explicacion": "Tiene datos añadidos al final del archivo, muy desordenados: parecen comprimidos o cifrados (entropía 8.0 de 8). Para el sistema, esto redujo la sospecha mucho."
+      },
+      {
+        "caracteristica": "f2417",
+        "nombre": "datadirectories.DEBUG.size",
+        "grupo": "datadirectories",
+        "valor": 0.0,
+        "aporte_shap": 0.4965,
+        "efecto": "aumenta la sospecha",
+        "nombre_amigable": "Información de depuración",
+        "observacion": "No incluye información de depuración.",
+        "efecto_corto": "hace desconfiar",
+        "peso": "un poco",
+        "termino": "información de depuración",
+        "explicacion": "No incluye información de depuración. Para el sistema, esto aumentó la sospecha un poco."
+      },
+      {
+        "caracteristica": "f2413",
+        "nombre": "datadirectories.SECURITY.size",
+        "grupo": "datadirectories",
+        "valor": 0.0,
+        "aporte_shap": 0.4623,
+        "efecto": "aumenta la sospecha",
+        "nombre_amigable": "Espacio reservado para la firma digital",
+        "observacion": "No reserva espacio para una firma digital.",
+        "efecto_corto": "hace desconfiar",
+        "peso": "un poco",
+        "termino": "firma digital",
+        "explicacion": "No reserva espacio para una firma digital. Para el sistema, esto aumentó la sospecha un poco."
+      },
+      {
+        "caracteristica": "f979",
+        "nombre": "section.props_hash_48",
+        "grupo": "section",
+        "valor": 0.0,
+        "aporte_shap": 0.4572,
+        "efecto": "aumenta la sospecha",
+        "nombre_amigable": "Partes del archivo (casilla 48)",
+        "observacion": "Una medida resumida de sus partes (casilla n.º 48 de su huella numérica) vale 0.",
+        "efecto_corto": "hace desconfiar",
+        "peso": "un poco",
+        "termino": "huella numérica (hashing)",
+        "explicacion": "Una medida resumida de sus partes (casilla n.º 48 de su huella numérica) vale 0. Para el sistema, esto aumentó la sospecha un poco."
+      },
+      {
+        "caracteristica": "f739",
+        "nombre": "header.characteristics.DLL",
+        "grupo": "header",
+        "valor": 0.0,
+        "aporte_shap": 0.4543,
+        "efecto": "aumenta la sospecha",
+        "nombre_amigable": "Tipo de archivo (programa o biblioteca)",
+        "observacion": "Es un programa ejecutable (.exe), no una biblioteca (DLL).",
+        "efecto_corto": "hace desconfiar",
+        "peso": "un poco",
+        "termino": "biblioteca (DLL)",
+        "explicacion": "Es un programa ejecutable (.exe), no una biblioteca (DLL). Para el sistema, esto aumentó la sospecha un poco."
+      }
+    ],
+    "glosario": [
+      {
+        "termino": "datos añadidos (overlay)",
+        "definicion": "Información pegada al final del archivo, después de las partes normales del programa. Algunos instaladores la usan; el malware también la usa para esconder contenido."
+      },
+      {
+        "termino": "información de depuración",
+        "definicion": "Datos que deja el compilador para que los programadores puedan revisar errores. Es habitual en software hecho con herramientas estándar."
+      },
+      {
+        "termino": "firma digital",
+        "definicion": "Sello electrónico que el fabricante pone a su programa y que Windows puede comprobar. Mucho software legítimo lo trae; un programa sin firma no es necesariamente peligroso, pero da menos garantías."
+      },
+      {
+        "termino": "huella numérica (hashing)",
+        "definicion": "Técnica del extractor para resumir listas largas (por ejemplo, los nombres de todas las funciones que usa un programa) en un número fijo de casillas: cada nombre cae en una casilla según una fórmula, y varias pueden compartir la misma."
+      },
+      {
+        "termino": "biblioteca (DLL)",
+        "definicion": "Archivo con funciones que otros programas usan; no se abre solo. Un programa (.exe) sí se ejecuta directamente."
+      }
+    ],
+    "modelo": "XGBoost",
+    "latencia_ms": 22.1,
+    "nombre_archivo": "pe_5mb.exe",
+    "tamano_bytes": 5242880,
+    "es_pe": true,
+    "sha256": "b7dece06b638375317b24887217fefc4b5620877eaf27d3f7eeda7e3c9f2b240",
+    "advertencias": [],
+    "latencia_total_ms": 4005.9
+  }
+}
